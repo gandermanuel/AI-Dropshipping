@@ -59,9 +59,9 @@ Sinnes-Check vor Ort als Einstieg, Duft liefert eine Partner-Manufaktur im Paket
 
 | Paket | Inhalt | Preis |
 |---|---|---|
-| Sinnes-Check vor Ort | 90 min Begehung, alle 5 Sinne, Kurzbericht mit 5 Sofortmaßnahmen; wird bei Buchung eines Pakets angerechnet | 190 € |
-| Duft & Klang | Signature-Duft mit Partner-Manufaktur, Diffusor-Setup, Klangkonzept/Playlist, kurzes Sound-Logo | ab 1.290 € |
-| Alle Sinne | zusätzlich Haptik (Visitenkarten, Gutscheine, Verpackung), Licht/Farbe, Geschmacksmoment, Umsetzungsbegleitung | ab 2.900 € |
+| Sinnes-Begehung (vor Ort; Online-Quiz heißt Sinnes-Check) | 90 min, alle 5 Sinne, Kurzbericht mit 5 Sofortmaßnahmen; wird bei Buchung eines Pakets angerechnet | 190 € |
+| Duft & Klang | Duft aus der Partner-Bibliothek abgestimmt, Diffusor, Klangkonzept inkl. Lizenzlösung, Nachbesuch | ab 1.490 € |
+| Alle Sinne | zusätzlich Sound-Logo, Haptik (Visitenkarten, Gutscheine, Verpackung), Licht/Farbe-Beratung, Geschmacksmoment, Umsetzungsbegleitung | ab 2.900 € |
 | Duft-Abo | Nachfüllung über Partner, laufend | ab 39 €/Monat |
 
 **Website-Aufbau** (`fuenfsinn/`):

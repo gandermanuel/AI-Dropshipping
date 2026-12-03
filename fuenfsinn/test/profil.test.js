@@ -34,3 +34,9 @@ test('mailto-Link ist korrekt kodiert', () => {
   assert.ok(!link.includes('ü'));
   assert.ok(decodeURIComponent(link).includes(GRUNDTOENE.zirbe.duft));
 });
+
+test('mailto-Link fragt nach der bezahlten Sinnes-Begehung, nicht nach dem Gratis-Check', () => {
+  const text = decodeURIComponent(mailtoLink(profil(['fels']), 'hallo@example.at'));
+  assert.ok(text.includes('Sinnes-Begehung'));
+  assert.ok(!text.includes('Sinnes-Check vor Ort'));
+});

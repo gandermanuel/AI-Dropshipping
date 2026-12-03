@@ -113,7 +113,7 @@ main > .hero { padding-top: clamp(2rem, 6vw, 5rem); }
 }
 
 /* Idee */
-.spalten { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem 3rem; }
+.spalten { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem 3rem; }
 
 /* Sinne */
 .sinne { background: var(--kalk-hell); }
@@ -128,12 +128,13 @@ main > .hero { padding-top: clamp(2rem, 6vw, 5rem); }
 /* Sinnes-Check */
 .check { background: var(--latsche); color: var(--kalk); }
 .check :focus-visible { outline-color: var(--zirbe); }
+.check .etikett :focus-visible { outline-color: var(--latsche); }
 .check .knopf { margin-top: .5rem; }
 .check .hinweis { background: rgba(228, 197, 156, .15); padding: 1rem; border-radius: 6px; }
 .fragen fieldset { border: 0; margin: 0 0 2.25rem; padding: 0; min-width: 0; }
 .fragen legend { font-size: 1.35rem; padding: 0; margin-bottom: .9rem; }
 .fragen .nr { display: block; font: .9rem/1.4 var(--sans); color: var(--zirbe); margin-bottom: .2rem; }
-.antworten { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .6rem; }
+.antworten { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr)); gap: .6rem; }
 .antworten label {
   display: flex; gap: .7rem; align-items: center;
   padding: .85rem 1rem;
@@ -147,7 +148,7 @@ main > .hero { padding-top: clamp(2rem, 6vw, 5rem); }
 #ergebnis:not(:empty) { margin-top: 3.5rem; }
 
 /* Pakete */
-.paket-liste { list-style: none; margin: 2.5rem 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; }
+.paket-liste { list-style: none; margin: 2.5rem 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); gap: 1.25rem; }
 .paket { background: var(--kalk-hell); border-radius: 6px; padding: 1.75rem; }
 .paket.einstieg { background-color: var(--zirbe); background-image: repeating-linear-gradient(100deg, rgba(110, 70, 30, .06) 0 2px, transparent 2px 11px); }
 .paket h3 { margin-bottom: .2rem; }
@@ -156,7 +157,7 @@ main > .hero { padding-top: clamp(2rem, 6vw, 5rem); }
 .paket p:last-child { margin-bottom: 0; }
 
 /* Ablauf: echte Reihenfolge, daher Nummern */
-.ablauf ol { list-style: none; counter-reset: schritt; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 2rem; }
+.ablauf ol { list-style: none; counter-reset: schritt; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr)); gap: 2rem; }
 .ablauf li { counter-increment: schritt; }
 .ablauf li::before { content: counter(schritt); display: block; font: 700 2.6rem/1 var(--serif); color: var(--alpenrose); margin-bottom: .6rem; }
 

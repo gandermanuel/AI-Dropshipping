@@ -110,7 +110,7 @@ function mailtoLink(p, email) {
     `Licht & Farbe: ${p.licht}`,
     `Geschmack: ${p.geschmack}`,
     '',
-    'Ich hätte gern einen Termin für einen Sinnes-Check vor Ort.',
+    'Ich hätte gern einen Termin für eine Sinnes-Begehung bei mir im Betrieb.',
     '',
     'Name:',
     'Betrieb:',
@@ -149,7 +149,8 @@ function spieleKlang(ton) {
 if (typeof document !== 'undefined') {
   const form = document.getElementById('check');
   const ergebnis = document.getElementById('ergebnis');
-  const email = document.getElementById('mail').textContent.trim();
+  // Adresse aus dem href lesen: Den nutzt auch der Kontakt-Link, so gibt es nur eine Stelle zum Ändern.
+  const email = (document.getElementById('mail')?.getAttribute('href') || '').replace(/^mailto:/, '');
   const klangMoeglich = Boolean(window.AudioContext || window.webkitAudioContext);
 
   form.querySelector('.fragen').innerHTML = FRAGEN.map((f, i) => `
@@ -175,7 +176,7 @@ if (typeof document !== 'undefined') {
           <a class="knopf" href="${mailtoLink(p, email)}">Profil per E-Mail schicken</a>
           ${klangMoeglich ? '<button class="knopf zweit" type="button" data-klang>Klang hören</button>' : ''}
         </div>
-        <p class="hinweis">Das ist ein erster Eindruck. Beim Sinnes-Check vor Ort finden wir heraus, was wirklich zu deinem Betrieb passt.</p>
+        <p class="hinweis">Das ist ein erster Eindruck. Bei einer Sinnes-Begehung vor Ort finden wir heraus, was wirklich zu deinem Betrieb passt.</p>
       </div>`;
     ergebnis.querySelector('.etikett-name').focus();
     ergebnis.querySelector('[data-klang]')?.addEventListener('click', () => spieleKlang(p.key));
