@@ -1,0 +1,193 @@
+/* fünfsinn – Kalkstein (Nordkette), Latsche, Zirbe, Alpenrose. Nur Systemschriften, keine externen Dateien. */
+:root {
+  --kalk: #e8eae4;
+  --kalk-hell: #f4f5f1;
+  --latsche: #1d3a2f;
+  --stein: #56605a;
+  --zirbe: #e4c59c;
+  --alpenrose: #a8325a;
+  --alpenrose-dunkel: #8a2548;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --rand: max(1.25rem, calc((100% - 72rem) / 2));
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+body {
+  margin: 0;
+  background: var(--kalk);
+  color: var(--latsche);
+  font: 1.125rem/1.65 var(--serif);
+}
+
+h1, h2, h3 { line-height: 1.1; margin: 0 0 .6em; font-weight: 700; }
+h1 { font-size: clamp(2.75rem, 8vw, 6rem); line-height: 1; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); letter-spacing: -.01em; }
+h3 { font-size: 1.3rem; }
+p { margin: 0 0 1em; max-width: 36em; }
+a { color: inherit; text-underline-offset: .2em; }
+
+:focus-visible { outline: 3px solid var(--alpenrose); outline-offset: 3px; }
+
+.lead { font-size: clamp(1.15rem, 2vw, 1.35rem); }
+.klein { font: .95rem/1.5 var(--sans); color: var(--stein); }
+
+.skip { position: absolute; left: -999px; top: .5rem; background: var(--latsche); color: var(--kalk); padding: .6rem 1rem; z-index: 10; }
+.skip:focus { left: .5rem; }
+
+/* Kopf */
+.kopf {
+  display: flex; flex-wrap: wrap; gap: .5rem 2rem; align-items: baseline; justify-content: space-between;
+  padding: 1.5rem var(--rand);
+  font-family: var(--sans);
+}
+.marke { font: 700 1.6rem/1 var(--serif); text-decoration: none; letter-spacing: -.01em; }
+.kopf nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.kopf nav a { text-decoration: none; padding: .25rem 0; }
+.kopf nav a:hover { text-decoration: underline; }
+
+/* Abschnitte: volle Breite, Inhalt mittig über --rand */
+main > section { padding: clamp(4rem, 9vw, 7rem) var(--rand); }
+
+/* Knöpfe */
+.knopf {
+  display: inline-block;
+  font: 600 1rem/1.2 var(--sans);
+  padding: .9rem 1.4rem;
+  border: 2px solid var(--alpenrose);
+  border-radius: 6px;
+  background: var(--alpenrose);
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+.knopf:hover { background: var(--alpenrose-dunkel); border-color: var(--alpenrose-dunkel); }
+.knopf.zweit { background: transparent; color: var(--latsche); border-color: var(--latsche); }
+.knopf.zweit:hover { background: var(--latsche); color: var(--kalk); }
+.klein-knopf { padding: .5rem .9rem; font-size: .9rem; }
+
+/* Hero */
+.hero {
+  display: grid; gap: 3rem; align-items: center;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+}
+main > .hero { padding-top: clamp(2rem, 6vw, 5rem); }
+.hero-aktionen { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.etikett.beispiel { transform: rotate(-2deg); justify-self: center; }
+
+/* Das Etikett: Ergebnis des Sinnes-Checks, gestaltet wie ein Duftetikett */
+.etikett {
+  background-color: var(--zirbe);
+  background-image: repeating-linear-gradient(100deg, rgba(110, 70, 30, .06) 0 2px, transparent 2px 11px);
+  color: var(--latsche);
+  border: 2px solid var(--latsche);
+  outline: 1px solid var(--latsche);
+  outline-offset: -9px;
+  border-radius: 4px;
+  padding: 2rem 2rem 1.5rem;
+  max-width: 28rem;
+  box-shadow: 0 18px 40px -20px rgba(29, 58, 47, .45);
+}
+.etikett-kopf { font: .9rem/1.2 var(--sans); letter-spacing: .04em; margin-bottom: .4rem; }
+.etikett-name { font-size: clamp(2.4rem, 5vw, 3.2rem); line-height: 1; margin: 0 0 .3rem; }
+.etikett-name:focus { outline: none; }
+.stimmung { font-style: italic; margin-bottom: 1.2rem; }
+.etikett dl { margin: 0; display: grid; gap: .55rem; }
+.etikett dl div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; }
+.etikett dt { font: 600 .9rem/1.6 var(--sans); }
+.etikett dd { margin: 0; line-height: 1.45; }
+.etikett .aktionen { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.6rem; }
+.etikett .knopf.zweit { color: var(--latsche); border-color: var(--latsche); }
+.etikett .knopf.zweit:hover { color: var(--zirbe); }
+.etikett .hinweis { font: .9rem/1.5 var(--sans); margin: 1.2rem 0 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .etikett.neu { animation: stempel .45s cubic-bezier(.2, .9, .3, 1.2); }
+}
+@keyframes stempel {
+  from { opacity: 0; transform: scale(1.06) rotate(-3deg); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Idee */
+.spalten { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem 3rem; }
+
+/* Sinne */
+.sinne { background: var(--kalk-hell); }
+.sinn-liste { margin: 2rem 0 0; }
+.sinn-liste div {
+  display: grid; grid-template-columns: minmax(8rem, 16rem) minmax(0, 36em); gap: .25rem 2rem;
+  padding: 1.4rem 0; border-top: 1px solid rgba(29, 58, 47, .18);
+}
+.sinn-liste dt { font-size: clamp(1.7rem, 3.5vw, 2.4rem); line-height: 1.1; font-weight: 700; }
+.sinn-liste dd { margin: 0; align-self: center; }
+
+/* Sinnes-Check */
+.check { background: var(--latsche); color: var(--kalk); }
+.check :focus-visible { outline-color: var(--zirbe); }
+.check .knopf { margin-top: .5rem; }
+.check .hinweis { background: rgba(228, 197, 156, .15); padding: 1rem; border-radius: 6px; }
+.fragen fieldset { border: 0; margin: 0 0 2.25rem; padding: 0; min-width: 0; }
+.fragen legend { font-size: 1.35rem; padding: 0; margin-bottom: .9rem; }
+.fragen .nr { display: block; font: .9rem/1.4 var(--sans); color: var(--zirbe); margin-bottom: .2rem; }
+.antworten { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .6rem; }
+.antworten label {
+  display: flex; gap: .7rem; align-items: center;
+  padding: .85rem 1rem;
+  border: 1px solid rgba(232, 234, 228, .3);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.antworten label:hover { border-color: var(--zirbe); }
+.antworten label:has(input:checked) { border-color: var(--zirbe); background: rgba(228, 197, 156, .16); }
+.antworten input { accent-color: var(--zirbe); width: 1.1rem; height: 1.1rem; margin: 0; flex: none; }
+#ergebnis:not(:empty) { margin-top: 3.5rem; }
+
+/* Pakete */
+.paket-liste { list-style: none; margin: 2.5rem 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; }
+.paket { background: var(--kalk-hell); border-radius: 6px; padding: 1.75rem; }
+.paket.einstieg { background-color: var(--zirbe); background-image: repeating-linear-gradient(100deg, rgba(110, 70, 30, .06) 0 2px, transparent 2px 11px); }
+.paket h3 { margin-bottom: .2rem; }
+.preis { font: 700 1.5rem/1.3 var(--serif); color: var(--alpenrose); }
+.paket.einstieg .preis { color: var(--latsche); }
+.paket p:last-child { margin-bottom: 0; }
+
+/* Ablauf: echte Reihenfolge, daher Nummern */
+.ablauf ol { list-style: none; counter-reset: schritt; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 2rem; }
+.ablauf li { counter-increment: schritt; }
+.ablauf li::before { content: counter(schritt); display: block; font: 700 2.6rem/1 var(--serif); color: var(--alpenrose); margin-bottom: .6rem; }
+
+/* Über mich */
+.ueber { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 3rem; align-items: center; background: var(--kalk-hell); }
+.foto-platz {
+  aspect-ratio: 4 / 5; display: grid; place-items: center; text-align: center; padding: 2rem;
+  border: 2px dashed var(--stein); border-radius: 6px; color: var(--stein); font: .95rem/1.5 var(--sans);
+}
+
+/* Kontakt */
+.kontakt-zeile { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; }
+#mail { font-size: clamp(1.5rem, 4vw, 2.4rem); font-weight: 700; overflow-wrap: anywhere; }
+
+/* Fuß */
+.fuss { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 2rem var(--rand); font: .95rem/1.5 var(--sans); color: var(--stein); border-top: 1px solid rgba(29, 58, 47, .18); }
+.fuss p { margin: 0; }
+.fuss a + a { margin-left: 1.25rem; }
+
+/* Unterseiten (Impressum, Datenschutz) */
+.text-seite { padding: 2rem var(--rand) 5rem; }
+.text-seite h2 { font-size: 1.4rem; margin-top: 2.2rem; }
+
+@media (max-width: 760px) {
+  .hero, .ueber { grid-template-columns: 1fr; }
+  .etikett.beispiel { transform: rotate(-1.5deg); }
+  .sinn-liste div { grid-template-columns: 1fr; }
+  .etikett dl div { grid-template-columns: 1fr; gap: 0; }
+  .etikett { padding: 1.6rem 1.5rem 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

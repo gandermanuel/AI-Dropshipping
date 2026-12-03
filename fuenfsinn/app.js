@@ -119,4 +119,81 @@ function mailtoLink(p, email) {
   return `mailto:${email}?subject=${encodeURIComponent(`Mein Sinnesprofil: ${p.name}`)}&body=${encodeURIComponent(text)}`;
 }
 
+// Ein kurzer Akkord je Grundton (Frequenzen in Hz), nur auf Klick.
+const AKKORDE = {
+  zirbe: [146.83, 220, 293.66],
+  berg: [440, 554.37, 659.25],
+  stube: [174.61, 220, 261.63, 329.63],
+  fels: [261.63, 392],
+};
+
+function spieleKlang(ton) {
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  const ctx = new Ctx();
+  AKKORDE[ton].forEach((frequenz, i) => {
+    const osc = ctx.createOscillator();
+    const lautstaerke = ctx.createGain();
+    const start = ctx.currentTime + i * 0.12;
+    osc.type = ton === 'berg' ? 'triangle' : 'sine';
+    osc.frequency.value = frequenz;
+    lautstaerke.gain.setValueAtTime(0.0001, start);
+    lautstaerke.gain.exponentialRampToValueAtTime(0.08, start + 0.04);
+    lautstaerke.gain.exponentialRampToValueAtTime(0.0001, start + 2.4);
+    osc.connect(lautstaerke).connect(ctx.destination);
+    osc.start(start);
+    osc.stop(start + 2.5);
+  });
+  setTimeout(() => ctx.close(), 3500);
+}
+
+if (typeof document !== 'undefined') {
+  const form = document.getElementById('check');
+  const ergebnis = document.getElementById('ergebnis');
+  const email = document.getElementById('mail').textContent.trim();
+  const klangMoeglich = Boolean(window.AudioContext || window.webkitAudioContext);
+
+  form.querySelector('.fragen').innerHTML = FRAGEN.map((f, i) => `
+    <fieldset>
+      <legend><span class="nr">Frage ${i + 1} von ${FRAGEN.length}</span>${f.frage}</legend>
+      <div class="antworten">
+        ${f.antworten.map(a => `<label><input type="radio" name="f${i}" value="${a.ton}" required> ${a.text}</label>`).join('')}
+      </div>
+    </fieldset>`).join('');
+
+  // Pflichtfelder prüft der Browser selbst, bevor submit feuert.
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const p = profil(FRAGEN.map((_, i) => form.elements[`f${i}`].value));
+    const sinne = [['Duft', p.duft], ['Klang', p.klang], ['Haptik', p.haptik], ['Licht & Farbe', p.licht], ['Geschmack', p.geschmack]];
+    ergebnis.innerHTML = `
+      <div class="etikett neu">
+        <p class="etikett-kopf">Dein Grundton</p>
+        <h3 class="etikett-name" tabindex="-1">${p.name}</h3>
+        <p class="stimmung">${p.stimmung}</p>
+        <dl>${sinne.map(([dt, dd]) => `<div><dt>${dt}</dt><dd>${dd}</dd></div>`).join('')}</dl>
+        <div class="aktionen">
+          <a class="knopf" href="${mailtoLink(p, email)}">Profil per E-Mail schicken</a>
+          ${klangMoeglich ? '<button class="knopf zweit" type="button" data-klang>Klang hören</button>' : ''}
+        </div>
+        <p class="hinweis">Das ist ein erster Eindruck. Beim Sinnes-Check vor Ort finden wir heraus, was wirklich zu deinem Betrieb passt.</p>
+      </div>`;
+    ergebnis.querySelector('.etikett-name').focus();
+    ergebnis.querySelector('[data-klang]')?.addEventListener('click', () => spieleKlang(p.key));
+  });
+
+  document.querySelectorAll('[data-kopieren]').forEach(knopf => {
+    knopf.addEventListener('click', async () => {
+      const ziel = document.getElementById(knopf.dataset.kopieren);
+      try {
+        await navigator.clipboard.writeText(ziel.textContent.trim());
+        knopf.textContent = 'Kopiert';
+      } catch {
+        // Ohne Clipboard-API (z. B. file://) wenigstens markieren.
+        getSelection().selectAllChildren(ziel);
+        knopf.textContent = 'Markiert, jetzt kopieren';
+      }
+    });
+  });
+}
+
 if (typeof module !== 'undefined') module.exports = { GRUNDTOENE, FRAGEN, profil, mailtoLink };
