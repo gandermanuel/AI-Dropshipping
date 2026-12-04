@@ -116,7 +116,7 @@ Etwa 2 Stunden pro Woche, dazu ca. 1 Stunde Verwaltung. Kaltakquise bringt erfah
    - Jede Karte trägt einen kurzen Code (z. B. „K7“). Im Gespräch danach fragen. Das ersetzt Tracking, das die Website bewusst nicht hat.
    - In Innsbruck persönlich abgeben (ca. 5 Betriebe pro Woche). Das kostet kein Porto, und du kommst gleich ins Gespräch.
    - Kosten für 50 Karten: Druck ca. 40–60 €, Duftmuster vom Partner (Preis anfragen).
-2. **Sinnes-Check auf der Website.** Er führt direkt zur E-Mail mit vorausgefülltem Profil.
+2. **Sinnes-Check auf der Website.** Er führt direkt zur E-Mail mit vorausgefülltem Profil. Der eigentliche Hook kommt danach: „Moment. Ich habe dich gerade viermal beeinflusst.“ Die Seite zeigt, welche vier (echten) Werbetricks im Check steckten und welche bei dir sichtbar waren. Wer das erlebt hat, glaubt dir, dass Wirkung planbar ist. Im Gespräch und beim 10-Minuten-Impuls (Punkt 4) lässt sich genau darauf aufbauen.
 3. **Google-Unternehmensprofil** (kostenlos) mit Fotos aus echten Projekten, sobald es welche gibt.
 4. **Netzwerke:** Junge Wirtschaft, Frau in der Wirtschaft Tirol, Vermieter-Treffen der Tourismusverbände (Zwischensaison). Dort einen 10-Minuten-Impuls anbieten: „Wie riecht dein Betrieb?“
 5. **Instagram, einmal pro Woche:** kurze Videos mit Ton („So klingt ein Friseursalon, so könnte er klingen“). Klang ist auf Social Media ein Vorteil, den Flyer nicht haben.
@@ -196,10 +196,12 @@ Ziel: 2–3 Begehungen, 1 Paket, 1 Referenz.
 
 ## 10. Die Website
 
-Liegt in diesem Ordner: `index.html`, `impressum.html`, `datenschutz.html`, `style.css`, `app.js`.
+Liegt in diesem Ordner: `index.html`, `impressum.html`, `datenschutz.html`, `style.css`, `app.js`, dazu `medien/` (Video, Standbilder, Quellen) und `schrift/`.
 
-- Eine Seite: Idee → fünf Sinne → **Sinnes-Check** (5 Fragen, Ergebnis als „Duft-Etikett“, mit Klang auf Klick und Versand per E-Mail) → Pakete → Ablauf → Über mich → Kontakt.
-- Keine Cookies, kein Tracking, keine externen Schriften. Deshalb ist auch kein Cookie-Banner nötig.
+- Eine Seite: Video-Hero mit den fünf Sinnen → Idee → fünf Sinne → **Sinnes-Check** (eine Frage pro Schritt, Ergebnis als „Duft-Etikett“, Preisanker, dann die Auflösung der vier Tricks) → Pakete → Ablauf → Über mich → Kontakt.
+- **Die vier Tricks sind bewusst alle wahr:** Priming durch das Video, Fortschrittsbalken startet bei 17 %, eine vorausgewählte Antwort, zuerst der hohe Paketpreis. Keine falschen Countdowns, Bewertungen oder Knappheit, denn wer vor der Auflösung abspringt, darf nicht getäuscht worden sein (UWG).
+- Video aus fünf Pexels-Clips (Lizenz siehe `medien/QUELLEN.md`). Später gegen eigene Aufnahmen aus echten Kundenprojekten tauschen, das wirkt noch stärker. Bei „Bewegung reduzieren“ zeigt die Seite ein Standbild.
+- Keine Cookies, kein Tracking, keine externen Schriften oder Videos. Deshalb ist auch kein Cookie-Banner nötig.
 - **Online stellen:** Den ganzen Ordner (ohne `konzept.md` und `test/`) bei einem Webhoster in der EU hochladen. Ein österreichischer oder deutscher Hoster mit Domain und E-Mail kostet ca. 3–6 €/Monat. Ein Hoster außerhalb der EU wäre ein Drittlandtransfer und müsste in der Datenschutzerklärung stehen.
 - **Test der Quiz-Logik:** `node --test test/*.test.js`
 
