@@ -116,7 +116,7 @@ Etwa 2 Stunden pro Woche, dazu ca. 1 Stunde Verwaltung. Kaltakquise bringt erfah
    - Jede Karte trägt einen kurzen Code (z. B. „K7“). Im Gespräch danach fragen. Das ersetzt Tracking, das die Website bewusst nicht hat.
    - In Innsbruck persönlich abgeben (ca. 5 Betriebe pro Woche). Das kostet kein Porto, und du kommst gleich ins Gespräch.
    - Kosten für 50 Karten: Druck ca. 40–60 €, Duftmuster vom Partner (Preis anfragen).
-2. **Sinnes-Check auf der Website.** Er führt direkt zur E-Mail mit vorausgefülltem Profil. Der eigentliche Hook kommt danach: „Moment. Ich habe dich gerade viermal beeinflusst.“ Die Seite zeigt, welche vier (echten) Werbetricks im Check steckten und welche bei dir sichtbar waren. Wer das erlebt hat, glaubt dir, dass Wirkung planbar ist. Im Gespräch und beim 10-Minuten-Impuls (Punkt 4) lässt sich genau darauf aufbauen.
+2. **Sinnes-Check auf der Website.** Er führt direkt zur E-Mail mit vorausgefülltem Profil. Der eigentliche Hook kommt danach: „Moment. Ich habe gerade viermal versucht, dich zu beeinflussen.“ Die Seite zeigt, welche vier (echten) Werbetricks im Check steckten und welche bei dir sichtbar waren. Wer das erlebt hat, glaubt dir, dass Wirkung planbar ist. Im Gespräch und beim 10-Minuten-Impuls (Punkt 4) lässt sich genau darauf aufbauen.
 3. **Google-Unternehmensprofil** (kostenlos) mit Fotos aus echten Projekten, sobald es welche gibt.
 4. **Netzwerke:** Junge Wirtschaft, Frau in der Wirtschaft Tirol, Vermieter-Treffen der Tourismusverbände (Zwischensaison). Dort einen 10-Minuten-Impuls anbieten: „Wie riecht dein Betrieb?“
 5. **Instagram, einmal pro Woche:** kurze Videos mit Ton („So klingt ein Friseursalon, so könnte er klingen“). Klang ist auf Social Media ein Vorteil, den Flyer nicht haben.

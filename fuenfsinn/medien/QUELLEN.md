@@ -11,6 +11,6 @@ ohne Namensnennung, Bearbeitung erlaubt. Heruntergeladen am 2026-12-04. Diese Li
 | Schnitt 4, `sehen.jpg` | Sehen | https://www.pexels.com/video/35946783/ (Nebelwald) |
 | Schnitt 5, `schmecken.jpg` | Schmecken | https://www.pexels.com/video/31656449/ (Honig) |
 
-`sinne.mp4` (1920×1080) und `sinne-hoch.mp4` (540×960) sind daraus geschnitten, `sinne.jpg` ist ein Standbild daraus.
+`sinne.mp4` (1920×1080) und `sinne-hoch.mp4` (720×1280) sind daraus geschnitten, `sinne.jpg` ist ein Standbild daraus.
 
 Schrift: Bodoni Moda (`../schrift/`), SIL Open Font License 1.1, siehe `../schrift/OFL.txt`.

@@ -21,7 +21,7 @@ beweist damit, was fünfsinn verkauft.
    - Fortschrittsbalken startet nicht bei 0 (1 von 6 Schritten gilt als erledigt, also 17 %),
    - Frage 4 hat eine vorausgewählte Antwort („Leinen, Wolle, Filz“),
    - Preisanker im Ergebnis: zuerst „Alle Sinne ab 2.900 €“, dann die Begehung um 190 €.
-4. **Auflösung** direkt unter dem Ergebnis: „Moment. Ich habe dich gerade viermal beeinflusst.“ Je Trick:
+4. **Auflösung** direkt unter dem Ergebnis: „Moment. Ich habe gerade viermal versucht, dich zu beeinflussen.“ Je Trick:
    was passiert ist und was davon bei dir sichtbar war (Anzahl warmer Antworten, Vorauswahl behalten oder
    geändert). Schluss: nichts davon war gelogen, genau so arbeite ich für deinen Betrieb.
 5. **Hochwertige Gestaltung:** dunkel und filmisch, Bodoni Moda als Display-Schrift (selbst gehostet, OFL),

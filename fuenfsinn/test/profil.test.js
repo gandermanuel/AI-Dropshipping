@@ -52,18 +52,27 @@ test('Vorauswahl zeigt auf eine echte Antwort in Frage 4', () => {
 });
 
 test('Auflösung: vier Tricks, mit dem, was bei dir sichtbar war', () => {
-  const tricks = aufloesung(['zirbe', 'stube', 'berg', 'stube', 'fels']);
+  const tricks = aufloesung(['zirbe', 'stube', 'zirbe', 'stube', 'fels'], true);
   assert.strictEqual(tricks.length, 4);
   for (const t of tricks) assert.ok(t.titel && t.was && t.beiDir);
-  assert.match(tricks[0].beiDir, /3 von 5/);
+  assert.match(tricks[0].beiDir, /3 von 4/); // die vorausgewählte Frage zählt nicht als Beleg
   assert.match(tricks[1].was, /17 %/);
   assert.match(tricks[2].beiDir, /behalten/);
-  assert.match(tricks[3].was, /2\.900 €/);
+  assert.match(tricks[3].was, /ab 2\.900 €/);
 });
 
 test('Auflösung: geänderte Vorauswahl und wenig warme Antworten', () => {
-  const tricks = aufloesung(['berg', 'fels', 'berg', 'fels', 'zirbe']);
-  assert.match(tricks[0].beiDir, /1 von 5/);
-  assert.match(tricks[0].beiDir, /schwer zu beeinflussen/);
+  const tricks = aufloesung(['berg', 'fels', 'berg', 'fels', 'zirbe'], true);
+  assert.match(tricks[0].beiDir, /1 von 4/);
+  assert.match(tricks[0].beiDir, /wenig/);
   assert.match(tricks[2].beiDir, /geändert/);
+});
+
+test('Auflösung behauptet nichts, was nicht passiert ist', () => {
+  const ohneVideo = aufloesung(['zirbe', 'stube', 'zirbe', 'stube', 'fels'], false);
+  assert.match(ohneVideo[0].beiDir, /lief das Video nicht/);
+  assert.doesNotMatch(ohneVideo[0].beiDir, /warm/);
+  for (const t of aufloesung(['zirbe', 'stube', 'zirbe', 'stube', 'fels'], true)) {
+    assert.doesNotMatch(t.was + t.beiDir, /hat der Anker gezogen|war dein Kopf/);
+  }
 });

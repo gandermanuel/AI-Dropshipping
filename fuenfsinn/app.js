@@ -127,16 +127,21 @@ function fortschritt(beantwortet) {
   return Math.round((beantwortet + 1) / (FRAGEN.length + 1) * 100);
 }
 
-function aufloesung(antworten) {
-  const warm = antworten.filter(a => a === 'zirbe' || a === 'stube').length;
+// videoLief: ob das Hero-Video bei dir überhaupt gespielt hat (nicht bei „Bewegung reduzieren“ oder Stromsparmodus).
+function aufloesung(antworten, videoLief) {
+  // Die vorausgewählte Frage zählt nicht als Beleg fürs Priming, sonst wäre „behalten“ doppelt gezählt.
+  const frei = antworten.filter((_, i) => i !== VORAUSWAHL.frage);
+  const warm = frei.filter(a => a === 'zirbe' || a === 'stube').length;
   const vorausText = FRAGEN[VORAUSWAHL.frage].antworten.find(a => a.ton === VORAUSWAHL.ton).text;
   return [
     {
       titel: 'Das Video ganz oben',
-      was: 'Rauch, Holz, Gras, Nebel, Honig: Bevor du die erste Frage gelesen hattest, war dein Kopf schon auf Wärme und Natur eingestellt. Das nennt man Priming.',
-      beiDir: warm >= 3
-        ? `${warm} von ${antworten.length} Antworten waren warm (Zirbe oder Stube). Ob es am Video lag, weiß niemand sicher. Genau das macht Priming so wirksam.`
-        : `Nur ${warm} von ${antworten.length} Antworten waren warm. Du warst schwer zu beeinflussen.`,
+      was: 'Rauch, ein Plattenspieler, Gras, Nebel, Honig: Oben laufen warme, natürliche Bilder, bevor du die erste Frage liest. Sie sollen dich auf Wärme einstimmen. Das nennt man Priming.',
+      beiDir: !videoLief
+        ? 'Bei dir lief das Video nicht, zum Beispiel wegen „Bewegung reduzieren“. Dieser Trick hatte keine Chance.'
+        : warm >= 3
+          ? `${warm} von ${frei.length} frei gewählten Antworten waren warm (Zirbe oder Stube). Ob das am Video lag, weiß niemand sicher. Genau das macht Priming so wirksam.`
+          : `Nur ${warm} von ${frei.length} frei gewählten Antworten waren warm. Bei dir zeigt sich davon wenig.`,
     },
     {
       titel: 'Der Fortschrittsbalken',
@@ -150,8 +155,8 @@ function aufloesung(antworten) {
     },
     {
       titel: 'Der Preis von 2.900 €',
-      was: 'Du hast zuerst das große Paket um 2.900 € gesehen. Danach wirken 190 € für die Begehung klein. Das nennt man Preisanker.',
-      beiDir: 'Wirkten die 190 € auf dich günstig? Dann hat der Anker gezogen.',
+      was: 'Im Ergebnis stand das Paket ab 2.900 € vor der Begehung um 190 €. Neben einem hohen Preis wirkt ein kleiner noch kleiner. Das nennt man Preisanker.',
+      beiDir: 'Wirkten die 190 € auf dich günstig? Dann kann der Anker mitgewirkt haben.',
     },
   ];
 }
@@ -191,7 +196,9 @@ if (typeof document !== 'undefined') {
   const videoKnopf = document.querySelector('.video-knopf');
   const takt = document.querySelectorAll('.sinn-takt li');
   const SCHNITT = 2.8; // Sekunden je Sinn im Zusammenschnitt, Wechsel mitten in der Überblendung
+  let videoLief = false; // die Auflösung darf Priming nur behaupten, wenn das Video wirklich lief
   if (video && !ruhig) {
+    video.addEventListener('playing', () => { videoLief = true; });
     video.preload = 'auto';
     video.play().then(() => { videoKnopf.hidden = false; }).catch(() => {}); // z. B. Stromsparmodus: Standbild bleibt
     videoKnopf.addEventListener('click', () => (video.paused ? video.play() : video.pause()));
@@ -224,7 +231,7 @@ if (typeof document !== 'undefined') {
   const weiter = form.querySelector('[data-weiter]');
 
   form.querySelector('.fragen').innerHTML = FRAGEN.map((f, i) => `
-    <fieldset tabindex="-1">
+    <fieldset tabindex="-1" aria-describedby="zaehler">
       <legend>${f.frage}</legend>
       <div class="antworten">
         ${f.antworten.map(a => `<label><input type="radio" name="f${i}" value="${a.ton}"${i === VORAUSWAHL.frage && a.ton === VORAUSWAHL.ton ? ' checked' : ''}> ${a.text}</label>`).join('')}
@@ -279,12 +286,13 @@ if (typeof document !== 'undefined') {
           ${klangMoeglich ? '<button class="knopf hell" type="button" data-klang>Klang hören</button>' : ''}
           <button class="knopf hell" type="button" data-neu>Neu starten</button>
         </div>
+        <p class="klein">Preise zzgl. allfälliger USt.</p>
       </div>
       <div class="aufloesung ergebnis-teil">
-        <h3>Moment. Ich habe dich gerade viermal beeinflusst.</h3>
+        <h3>Moment. Ich habe gerade viermal versucht, dich zu beeinflussen.</h3>
         <button class="knopf" type="button" data-zeig>Zeig mir, wie</button>
         <div class="tricks-bereich" hidden>
-          <ol class="tricks" tabindex="-1" aria-label="Die vier Tricks">${aufloesung(antworten).map(t => `
+          <ol class="tricks" tabindex="-1" aria-label="Die vier Tricks">${aufloesung(antworten, videoLief).map(t => `
             <li><h4>${t.titel}</h4><p>${t.was}</p><p class="bei-dir">Bei dir: ${t.beiDir}</p></li>`).join('')}
           </ol>
           <p class="schluss">Nichts davon war gelogen. Genau so arbeite ich für deinen Betrieb: mit Duft, Klang und Licht, die wirken, ohne zu täuschen.</p>
