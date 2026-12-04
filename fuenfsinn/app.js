@@ -119,6 +119,43 @@ function mailtoLink(p, email) {
   return `mailto:${email}?subject=${encodeURIComponent(`Mein Sinnesprofil: ${p.name}`)}&body=${encodeURIComponent(text)}`;
 }
 
+// Die vier Tricks im Check. Alle sind wahr, die Auflösung zeigt sie direkt nach dem Ergebnis.
+const VORAUSWAHL = { frage: 3, ton: 'stube' };
+
+// Endowed Progress: Der Start zählt schon als erledigter Schritt.
+function fortschritt(beantwortet) {
+  return Math.round((beantwortet + 1) / (FRAGEN.length + 1) * 100);
+}
+
+function aufloesung(antworten) {
+  const warm = antworten.filter(a => a === 'zirbe' || a === 'stube').length;
+  const vorausText = FRAGEN[VORAUSWAHL.frage].antworten.find(a => a.ton === VORAUSWAHL.ton).text;
+  return [
+    {
+      titel: 'Das Video ganz oben',
+      was: 'Rauch, Holz, Gras, Nebel, Honig: Bevor du die erste Frage gelesen hattest, war dein Kopf schon auf Wärme und Natur eingestellt. Das nennt man Priming.',
+      beiDir: warm >= 3
+        ? `${warm} von ${antworten.length} Antworten waren warm (Zirbe oder Stube). Ob es am Video lag, weiß niemand sicher. Genau das macht Priming so wirksam.`
+        : `Nur ${warm} von ${antworten.length} Antworten waren warm. Du warst schwer zu beeinflussen.`,
+    },
+    {
+      titel: 'Der Fortschrittsbalken',
+      was: `Er stand schon bei ${fortschritt(0)} %, bevor du überhaupt geantwortet hattest. Wer glaubt, schon angefangen zu haben, hört seltener auf.`,
+      beiDir: `Du hast alle ${FRAGEN.length} Fragen beantwortet.`,
+    },
+    {
+      titel: 'Die vorausgewählte Antwort',
+      was: `Bei Frage ${VORAUSWAHL.frage + 1} war „${vorausText}“ schon angeklickt. Eine Voreinstellung lassen viele einfach stehen.`,
+      beiDir: antworten[VORAUSWAHL.frage] === VORAUSWAHL.ton ? 'Du hast sie behalten.' : 'Du hast sie geändert. Gut aufgepasst.',
+    },
+    {
+      titel: 'Der Preis von 2.900 €',
+      was: 'Du hast zuerst das große Paket um 2.900 € gesehen. Danach wirken 190 € für die Begehung klein. Das nennt man Preisanker.',
+      beiDir: 'Wirkten die 190 € auf dich günstig? Dann hat der Anker gezogen.',
+    },
+  ];
+}
+
 // Ein kurzer Akkord je Grundton (Frequenzen in Hz), nur auf Klick.
 const AKKORDE = {
   zirbe: [146.83, 220, 293.66],
@@ -197,4 +234,4 @@ if (typeof document !== 'undefined') {
   });
 }
 
-if (typeof module !== 'undefined') module.exports = { GRUNDTOENE, FRAGEN, profil, mailtoLink };
+if (typeof module !== 'undefined') module.exports = { GRUNDTOENE, FRAGEN, profil, mailtoLink, VORAUSWAHL, fortschritt, aufloesung };

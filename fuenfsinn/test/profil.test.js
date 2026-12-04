@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { GRUNDTOENE, FRAGEN, profil, mailtoLink } = require('../app.js');
+const { GRUNDTOENE, FRAGEN, profil, mailtoLink, VORAUSWAHL, fortschritt, aufloesung } = require('../app.js');
 
 test('Mehrheit der Antworten bestimmt den Grundton', () => {
   assert.strictEqual(profil(['berg', 'berg', 'zirbe', 'fels', 'berg']).key, 'berg');
@@ -39,4 +39,31 @@ test('mailto-Link fragt nach der bezahlten Sinnes-Begehung, nicht nach dem Grati
   const text = decodeURIComponent(mailtoLink(profil(['fels']), 'hallo@example.at'));
   assert.ok(text.includes('Sinnes-Begehung'));
   assert.ok(!text.includes('Sinnes-Check vor Ort'));
+});
+
+test('Fortschritt startet bei 17 % und endet bei 100 %', () => {
+  assert.strictEqual(fortschritt(0), 17);
+  assert.strictEqual(fortschritt(FRAGEN.length), 100);
+});
+
+test('Vorauswahl zeigt auf eine echte Antwort in Frage 4', () => {
+  assert.strictEqual(VORAUSWAHL.frage, 3);
+  assert.ok(FRAGEN[VORAUSWAHL.frage].antworten.some(a => a.ton === VORAUSWAHL.ton));
+});
+
+test('Auflösung: vier Tricks, mit dem, was bei dir sichtbar war', () => {
+  const tricks = aufloesung(['zirbe', 'stube', 'berg', 'stube', 'fels']);
+  assert.strictEqual(tricks.length, 4);
+  for (const t of tricks) assert.ok(t.titel && t.was && t.beiDir);
+  assert.match(tricks[0].beiDir, /3 von 5/);
+  assert.match(tricks[1].was, /17 %/);
+  assert.match(tricks[2].beiDir, /behalten/);
+  assert.match(tricks[3].was, /2\.900 €/);
+});
+
+test('Auflösung: geänderte Vorauswahl und wenig warme Antworten', () => {
+  const tricks = aufloesung(['berg', 'fels', 'berg', 'fels', 'zirbe']);
+  assert.match(tricks[0].beiDir, /1 von 5/);
+  assert.match(tricks[0].beiDir, /schwer zu beeinflussen/);
+  assert.match(tricks[2].beiDir, /geändert/);
 });
