@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>fünfsinn – Marketing für alle Sinne, Innsbruck</title>
   <meta name="description" content="Ich helfe Einzelunternehmern in Tirol, dass man ihre Marke riechen, hören und spüren kann. Mach den kostenlosen Sinnes-Check.">
+  <link rel="preload" href="schrift/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-  <header class="kopf">
+  <header class="kopf auf-video">
     <a class="marke" href="#">fünfsinn</a>
     <nav aria-label="Hauptnavigation">
       <a href="#check-bereich">Sinnes-Check</a>
@@ -21,82 +23,105 @@
 
   <main id="inhalt">
     <section class="hero">
+      <video class="hero-video" muted loop playsinline preload="metadata" poster="medien/sinne.jpg" aria-hidden="true">
+        <source src="medien/sinne-hoch.mp4" type="video/mp4" media="(max-aspect-ratio: 1/1)">
+        <source src="medien/sinne.mp4" type="video/mp4">
+      </video>
+      <div class="hero-schleier"></div>
       <div class="hero-text">
-        <h1>Wie riecht dein Geschäft?</h1>
-        <p class="lead">Kunden vergessen Angebote. Wie es bei dir gerochen, geklungen und sich angefühlt hat, vergessen sie nicht. Ich helfe Einzelunternehmern in Tirol, ihre Marke mit allen fünf Sinnen erlebbar zu machen.</p>
+        <h1><span>Wie riecht</span> <span>dein Geschäft?</span></h1>
+        <p class="lead">Kunden vergessen Angebote. Wie es bei dir gerochen, geklungen und sich angefühlt hat, vergessen sie nicht. Ich mache Marken von Einzelunternehmern in Tirol mit allen fünf Sinnen erlebbar.</p>
         <p class="hero-aktionen">
-          <a class="knopf" href="#check-bereich">Sinnes-Check machen</a>
-          <a class="knopf zweit" href="#kontakt">Termin anfragen</a>
+          <a class="knopf" href="#check-bereich">Sinnes-Check starten</a>
+          <a class="knopf hell" href="#pakete">Pakete ansehen</a>
         </p>
-        <p class="klein">Der Check dauert zwei Minuten und ist kostenlos.</p>
+        <p class="hinweis-klein">Zwei Minuten, kostenlos, mit einer Überraschung am Ende.</p>
       </div>
-      <div class="etikett beispiel" aria-label="Beispiel für ein Sinnesprofil">
-        <p class="etikett-kopf">Beispiel-Profil</p>
-        <p class="etikett-name">Zirbe</p>
-        <p class="stimmung">ruhig, geerdet, natürlich</p>
-        <dl>
-          <div><dt>Duft</dt><dd>Zirbenholz mit einem Hauch Moos</dd></div>
-          <div><dt>Klang</dt><dd>leise Akustik, viel Pause</dd></div>
-          <div><dt>Haptik</dt><dd>raues Naturpapier</dd></div>
-        </dl>
+      <div class="hero-leiste">
+        <button class="video-knopf" type="button" hidden>Video pausieren</button>
+        <ol class="sinn-takt" aria-hidden="true">
+          <li>Riechen</li><li>Hören</li><li>Fühlen</li><li>Sehen</li><li>Schmecken</li>
+        </ol>
       </div>
     </section>
 
-    <section class="idee">
-      <h2>Werbung, an die man sich erinnert</h2>
+    <section class="idee" aria-labelledby="idee-titel">
+      <h2 id="idee-titel" class="zitat">Hängen bleibt nicht der Flyer. Hängen bleibt der Duft beim Reinkommen.</h2>
       <div class="spalten">
-        <p>Flyer, Anzeigen, Posts: Alle wollen gleichzeitig gesehen werden. Hängen bleibt meistens etwas anderes. Der Duft beim Reinkommen, die Musik im Hintergrund, die Karte, die gut in der Hand liegt.</p>
+        <p>Flyer, Anzeigen, Posts: Alle wollen gleichzeitig gesehen werden. Woran Kunden sich erinnern, ist etwas anderes. Die Musik im Hintergrund, das Licht, die Karte, die gut in der Hand liegt.</p>
         <p>Große Marken planen das seit Jahren. Ich bringe es zu kleinen Betrieben: zum Friseursalon, zum Café, zur Physiopraxis, zum Hofladen, zur Ferienwohnung. Mit Mitteln, die zu deinem Budget passen.</p>
       </div>
     </section>
 
     <section class="sinne" aria-labelledby="sinne-titel">
       <h2 id="sinne-titel">Die fünf Sinne deiner Marke</h2>
-      <dl class="sinn-liste">
-        <div><dt>Riechen</dt><dd>Ein eigener Raumduft, den Kunden mit dir verbinden. Vom Eingang bis zur Gutscheinkarte.</dd></div>
-        <div><dt>Hören</dt><dd>Musik, Lautstärke, Stille. Auf Wunsch ein kurzes Sound-Logo, das man wiedererkennt. Musik im Geschäft braucht eine AKM-Lizenz, das klären wir gleich mit.</dd></div>
-        <div><dt>Fühlen</dt><dd>Papier, das man nicht wegwirft. Visitenkarten, Gutscheine und Verpackung, die sich nach dir anfühlen.</dd></div>
-        <div><dt>Sehen</dt><dd>Licht und Farbe im Raum. Oft macht die Lichtfarbe mehr aus als ein neues Logo.</dd></div>
-        <div><dt>Schmecken</dt><dd>Ein kleiner Moment zum Abschluss: ein Tee, Wasser mit Minze, ein Keks vom Bäcker nebenan.</dd></div>
-      </dl>
+      <div class="sinn-reihe" tabindex="0" role="region" aria-label="Die fünf Sinne, seitlich scrollbar">
+        <figure class="sinn" data-zeigen>
+          <img src="medien/riechen.jpg" alt="Rauch steigt von einem Räucherstäbchen auf" width="640" height="800" loading="lazy">
+          <figcaption><h3>Riechen</h3><p>Ein eigener Raumduft, den Kunden mit dir verbinden. Vom Eingang bis zur Gutscheinkarte.</p></figcaption>
+        </figure>
+        <figure class="sinn" data-zeigen>
+          <img src="medien/hoeren.jpg" alt="Tonabnehmer auf einer laufenden Schallplatte" width="640" height="800" loading="lazy">
+          <figcaption><h3>Hören</h3><p>Musik, Lautstärke, Stille. Auf Wunsch ein kurzes Sound-Logo. Musik im Geschäft braucht eine AKM-Lizenz, das klären wir gleich mit.</p></figcaption>
+        </figure>
+        <figure class="sinn" data-zeigen>
+          <img src="medien/fuehlen.jpg" alt="Hände streichen durch trockenes Gras" width="640" height="800" loading="lazy">
+          <figcaption><h3>Fühlen</h3><p>Papier, das man nicht wegwirft. Visitenkarten, Gutscheine und Verpackung, die sich nach dir anfühlen.</p></figcaption>
+        </figure>
+        <figure class="sinn" data-zeigen>
+          <img src="medien/sehen.jpg" alt="Fichten im Nebel" width="640" height="800" loading="lazy">
+          <figcaption><h3>Sehen</h3><p>Licht und Farbe im Raum. Oft macht die Lichtfarbe mehr aus als ein neues Logo.</p></figcaption>
+        </figure>
+        <figure class="sinn" data-zeigen>
+          <img src="medien/schmecken.jpg" alt="Honig in Nahaufnahme" width="640" height="800" loading="lazy">
+          <figcaption><h3>Schmecken</h3><p>Ein kleiner Moment zum Abschluss: ein Tee, Wasser mit Minze, ein Keks vom Bäcker nebenan.</p></figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="check" id="check-bereich" aria-labelledby="check-titel">
       <div class="check-innen">
         <h2 id="check-titel">Der Sinnes-Check</h2>
-        <p class="lead">Fünf Fragen, kein Login, keine Daten, die gespeichert werden. Am Ende bekommst du ein Sinnesprofil für deinen Betrieb.</p>
+        <p class="lead">Fünf Fragen, kein Login, nichts wird gespeichert. Am Ende bekommst du ein Sinnesprofil für deinen Betrieb.</p>
         <noscript><p class="hinweis">Der Sinnes-Check braucht JavaScript. Du kannst mir aber auch direkt schreiben, siehe Kontakt unten.</p></noscript>
-        <form id="check">
+        <form id="check" hidden>
+          <div class="check-kopf">
+            <p class="zaehler"></p>
+            <div class="balken" aria-hidden="true"><span></span></div>
+          </div>
           <div class="fragen"></div>
-          <button class="knopf" type="submit">Mein Sinnesprofil zeigen</button>
+          <div class="check-nav">
+            <button class="knopf hell" type="button" data-zurueck>Zurück</button>
+            <button class="knopf" type="submit" data-weiter>Weiter</button>
+          </div>
         </form>
-        <div id="ergebnis" aria-live="polite"></div>
+        <div id="ergebnis"></div>
       </div>
     </section>
 
     <section class="pakete" id="pakete" aria-labelledby="pakete-titel">
       <h2 id="pakete-titel">Pakete</h2>
-      <p class="lead">Klare Preise: Nach der Begehung bekommst du ein schriftliches Angebot mit Fixpreis. Ich nehme höchstens zwei neue Paketkunden pro Monat an, damit jeder Duft wirklich passt.</p>
+      <p class="lead">Nach der Begehung bekommst du ein schriftliches Angebot mit Fixpreis. Ich nehme höchstens zwei neue Paketkunden pro Monat an, damit jeder Duft wirklich passt.</p>
       <ul class="paket-liste">
         <li class="paket einstieg">
           <h3>Sinnes-Begehung</h3>
-          <p class="preis">190 €</p>
           <p>90 Minuten bei dir im Betrieb. Ich gehe alle fünf Sinne durch, du bekommst einen Kurzbericht mit fünf Sofortmaßnahmen. Buchst du danach ein Paket, rechne ich die 190 € an.</p>
+          <p class="preis">190 €</p>
         </li>
         <li class="paket">
           <h3>Duft &amp; Klang</h3>
-          <p class="preis">ab 1.490 €</p>
           <p>Ein Duft, der zu deinem Betrieb passt: mit einer Duftmanufaktur aus deren Duftbibliothek ausgewählt und auf deinen Raum abgestimmt, samt Diffusor. Dazu ein Klangkonzept für deinen Raum: Musik, Lautstärke und die passende Lizenz. Nach vier Wochen komme ich zum Nachjustieren.</p>
+          <p class="preis">ab 1.490 €</p>
         </li>
         <li class="paket">
           <h3>Alle Sinne</h3>
-          <p class="preis">ab 2.900 €</p>
           <p>Alles aus Duft &amp; Klang, dazu ein eigenes kurzes Sound-Logo. Außerdem Dinge zum Anfassen (Visitenkarten, Gutscheine, Verpackung), Beratung zu Licht und Farbe im Raum und ein kleiner Geschmacksmoment für deine Kunden. Ich begleite die Umsetzung.</p>
+          <p class="preis">ab 2.900 €</p>
         </li>
         <li class="paket">
           <h3>Duft-Abo</h3>
-          <p class="preis">ab 39 € im Monat</p>
           <p>Nachfüllung für deinen Diffusor, regelmäßig geliefert, damit dein Duft nie ausgeht.</p>
+          <p class="preis">ab 39 € im Monat</p>
         </li>
       </ul>
       <p class="klein">Alle Preise zzgl. allfälliger USt.</p>
@@ -126,7 +151,7 @@
       <p class="lead">Erzähl mir kurz, was du machst und wo dein Betrieb ist. Ich melde mich innerhalb von zwei Werktagen.</p>
       <p class="kontakt-zeile">
         <a id="mail" href="mailto:hallo@example.at">hallo@example.at</a>
-        <button class="knopf zweit klein-knopf" type="button" data-kopieren="mail">Adresse kopieren</button>
+        <button class="knopf hell klein-knopf" type="button" data-kopieren="mail">Adresse kopieren</button>
       </p>
       <p class="kontakt-zeile"><a href="tel:+430000000000">[Platzhalter: Telefonnummer]</a></p>
     </section>

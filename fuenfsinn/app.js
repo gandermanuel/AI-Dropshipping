@@ -184,40 +184,128 @@ function spieleKlang(ton) {
 }
 
 if (typeof document !== 'undefined') {
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Hero-Video startet nur ohne „Bewegung reduzieren“. Pause-Knopf wegen WCAG 2.2.2.
+  const video = document.querySelector('.hero-video');
+  const videoKnopf = document.querySelector('.video-knopf');
+  const takt = document.querySelectorAll('.sinn-takt li');
+  const SCHNITT = 2.8; // Sekunden je Sinn im Zusammenschnitt, Wechsel mitten in der Überblendung
+  if (video && !ruhig) {
+    video.preload = 'auto';
+    video.play().then(() => { videoKnopf.hidden = false; }).catch(() => {}); // z. B. Stromsparmodus: Standbild bleibt
+    videoKnopf.addEventListener('click', () => (video.paused ? video.play() : video.pause()));
+    video.addEventListener('play', () => { videoKnopf.textContent = 'Video pausieren'; });
+    video.addEventListener('pause', () => { videoKnopf.textContent = 'Video abspielen'; });
+    video.addEventListener('timeupdate', () => {
+      const i = Math.max(0, Math.min(takt.length - 1, Math.floor((video.currentTime - 0.4) / SCHNITT)));
+      takt.forEach((li, j) => li.classList.toggle('aktiv', i === j));
+    });
+  }
+
+  // Bilder der fünf Sinne öffnen sich, sobald sie ins Bild kommen.
+  const zeigen = document.querySelectorAll('[data-zeigen]');
+  if ('IntersectionObserver' in window) {
+    const beobachter = new IntersectionObserver(eintraege => eintraege.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('sichtbar'); beobachter.unobserve(e.target); }
+    }), { threshold: 0.2 });
+    zeigen.forEach(el => beobachter.observe(el));
+  } else zeigen.forEach(el => el.classList.add('sichtbar'));
+
+  // Sinnes-Check: eine Frage pro Schritt.
   const form = document.getElementById('check');
   const ergebnis = document.getElementById('ergebnis');
   // Adresse aus dem href lesen: Den nutzt auch der Kontakt-Link, so gibt es nur eine Stelle zum Ändern.
   const email = (document.getElementById('mail')?.getAttribute('href') || '').replace(/^mailto:/, '');
   const klangMoeglich = Boolean(window.AudioContext || window.webkitAudioContext);
+  const zaehler = form.querySelector('.zaehler');
+  const balken = form.querySelector('.balken span');
+  const zurueck = form.querySelector('[data-zurueck]');
+  const weiter = form.querySelector('[data-weiter]');
 
   form.querySelector('.fragen').innerHTML = FRAGEN.map((f, i) => `
-    <fieldset>
-      <legend><span class="nr">Frage ${i + 1} von ${FRAGEN.length}</span>${f.frage}</legend>
+    <fieldset tabindex="-1">
+      <legend>${f.frage}</legend>
       <div class="antworten">
-        ${f.antworten.map(a => `<label><input type="radio" name="f${i}" value="${a.ton}" required> ${a.text}</label>`).join('')}
+        ${f.antworten.map(a => `<label><input type="radio" name="f${i}" value="${a.ton}"${i === VORAUSWAHL.frage && a.ton === VORAUSWAHL.ton ? ' checked' : ''}> ${a.text}</label>`).join('')}
       </div>
     </fieldset>`).join('');
+  const schritte = [...form.querySelectorAll('fieldset')];
+  let aktuell = 0;
 
-  // Pflichtfelder prüft der Browser selbst, bevor submit feuert.
+  function zeige(i, fokus) {
+    aktuell = i;
+    schritte.forEach((f, j) => {
+      f.hidden = j !== i;
+      f.classList.toggle('neu', j === i);
+      // Pflicht nur im sichtbaren Schritt, sonst blockieren versteckte Felder die Browser-Prüfung.
+      f.querySelectorAll('input').forEach(input => { input.required = j === i; });
+    });
+    zaehler.textContent = `Frage ${i + 1} von ${FRAGEN.length}`;
+    balken.style.width = `${fortschritt(i)}%`;
+    zurueck.hidden = i === 0;
+    weiter.textContent = i === FRAGEN.length - 1 ? 'Mein Profil zeigen' : 'Weiter';
+    if (fokus) schritte[i].focus();
+  }
+  form.hidden = false;
+  zeige(0, false);
+
+  zurueck.addEventListener('click', () => zeige(aktuell - 1, true));
+  // submit feuert erst, wenn im sichtbaren Schritt eine Antwort gewählt ist.
   form.addEventListener('submit', e => {
     e.preventDefault();
-    const p = profil(FRAGEN.map((_, i) => form.elements[`f${i}`].value));
+    if (aktuell < FRAGEN.length - 1) return zeige(aktuell + 1, true);
+    zeigeErgebnis(FRAGEN.map((_, i) => form.elements[`f${i}`].value));
+  });
+
+  function zeigeErgebnis(antworten) {
+    const p = profil(antworten);
+    const link = mailtoLink(p, email);
     const sinne = [['Duft', p.duft], ['Klang', p.klang], ['Haptik', p.haptik], ['Licht & Farbe', p.licht], ['Geschmack', p.geschmack]];
+    form.hidden = true;
+    // Reihenfolge ist Absicht: erst das große Paket als Preisanker, dann die Begehung, dann die Auflösung.
     ergebnis.innerHTML = `
-      <div class="etikett neu">
+      <div class="etikett ergebnis-teil">
         <p class="etikett-kopf">Dein Grundton</p>
         <h3 class="etikett-name" tabindex="-1">${p.name}</h3>
         <p class="stimmung">${p.stimmung}</p>
         <dl>${sinne.map(([dt, dd]) => `<div><dt>${dt}</dt><dd>${dd}</dd></div>`).join('')}</dl>
+      </div>
+      <div class="angebot ergebnis-teil">
+        <div class="angebot-zeile"><p>Das ganze Konzept für alle Sinne</p><p class="angebot-preis">ab 2.900 €</p></div>
+        <div class="angebot-zeile"><p>Zum Kennenlernen: die Sinnes-Begehung bei dir vor Ort</p><p class="angebot-preis">190 €</p></div>
         <div class="aktionen">
-          <a class="knopf" href="${mailtoLink(p, email)}">Profil per E-Mail schicken</a>
-          ${klangMoeglich ? '<button class="knopf zweit" type="button" data-klang>Klang hören</button>' : ''}
+          <a class="knopf" href="${link}">Begehung anfragen</a>
+          ${klangMoeglich ? '<button class="knopf hell" type="button" data-klang>Klang hören</button>' : ''}
+          <button class="knopf hell" type="button" data-neu>Neu starten</button>
         </div>
-        <p class="hinweis">Das ist ein erster Eindruck. Bei einer Sinnes-Begehung vor Ort finden wir heraus, was wirklich zu deinem Betrieb passt.</p>
+      </div>
+      <div class="aufloesung ergebnis-teil">
+        <h3>Moment. Ich habe dich gerade viermal beeinflusst.</h3>
+        <button class="knopf" type="button" data-zeig>Zeig mir, wie</button>
+        <div class="tricks-bereich" hidden>
+          <ol class="tricks" tabindex="-1" aria-label="Die vier Tricks">${aufloesung(antworten).map(t => `
+            <li><h4>${t.titel}</h4><p>${t.was}</p><p class="bei-dir">Bei dir: ${t.beiDir}</p></li>`).join('')}
+          </ol>
+          <p class="schluss">Nichts davon war gelogen. Genau so arbeite ich für deinen Betrieb: mit Duft, Klang und Licht, die wirken, ohne zu täuschen.</p>
+          <div class="aktionen"><a class="knopf" href="${link}">Sinnes-Begehung anfragen</a></div>
+        </div>
       </div>`;
     ergebnis.querySelector('.etikett-name').focus();
     ergebnis.querySelector('[data-klang]')?.addEventListener('click', () => spieleKlang(p.key));
-  });
+    ergebnis.querySelector('[data-neu]').addEventListener('click', () => {
+      ergebnis.innerHTML = '';
+      form.reset(); // setzt auch die Vorauswahl wieder
+      form.hidden = false;
+      zeige(0, true);
+    });
+    const zeig = ergebnis.querySelector('[data-zeig]');
+    zeig.addEventListener('click', () => {
+      ergebnis.querySelector('.tricks-bereich').hidden = false;
+      zeig.hidden = true;
+      ergebnis.querySelector('.tricks').focus();
+    });
+  }
 
   document.querySelectorAll('[data-kopieren]').forEach(knopf => {
     knopf.addEventListener('click', async () => {
