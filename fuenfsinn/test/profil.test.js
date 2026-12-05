@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { GRUNDTOENE, FRAGEN, profil, mailtoLink, VORAUSWAHL, fortschritt, aufloesung } = require('../app.js');
+const { GRUNDTOENE, FRAGEN, profil, mailtoLink, VORAUSWAHL, fortschritt, aufloesung, PREISE } = require('../app.js');
 
 test('Mehrheit der Antworten bestimmt den Grundton', () => {
   assert.strictEqual(profil(['berg', 'berg', 'zirbe', 'fels', 'berg']).key, 'berg');
@@ -75,4 +75,11 @@ test('Auflösung behauptet nichts, was nicht passiert ist', () => {
   for (const t of aufloesung(['zirbe', 'stube', 'zirbe', 'stube', 'fels'], true)) {
     assert.doesNotMatch(t.was + t.beiDir, /hat der Anker gezogen|war dein Kopf/);
   }
+});
+
+test('Preisanker nennt die Preise in der Reihenfolge, in der das Ergebnis sie zeigt', () => {
+  const { was } = aufloesung(['zirbe', 'stube', 'zirbe', 'stube', 'fels'], true)[3];
+  const pos = [PREISE.alleSinne, PREISE.set, PREISE.begehung].map(preis => was.indexOf(preis));
+  assert.ok(pos.every(i => i >= 0), was);
+  assert.deepStrictEqual([...pos].sort((a, b) => a - b), pos);
 });

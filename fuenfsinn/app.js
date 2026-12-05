@@ -119,6 +119,9 @@ function mailtoLink(p, email) {
   return `mailto:${email}?subject=${encodeURIComponent(`Mein Sinnesprofil: ${p.name}`)}&body=${encodeURIComponent(text)}`;
 }
 
+// Eine Stelle für die Preise: Ergebnis und Auflösung nennen sie gleich, ein Test prüft die Seite dagegen.
+const PREISE = { begehung: '190 €', set: 'ab 1.490 €', fein: '+ 350 €', alleSinne: 'ab 2.900 €', abo: 'ab 39 €' };
+
 // Die vier Tricks im Check. Alle sind wahr, die Auflösung zeigt sie direkt nach dem Ergebnis.
 const VORAUSWAHL = { frage: 3, ton: 'stube' };
 
@@ -154,9 +157,9 @@ function aufloesung(antworten, videoLief) {
       beiDir: antworten[VORAUSWAHL.frage] === VORAUSWAHL.ton ? 'Du hast sie behalten.' : 'Du hast sie geändert. Gut aufgepasst.',
     },
     {
-      titel: 'Der Preis von 2.900 €',
-      was: 'Im Ergebnis stand das Paket ab 2.900 € vor der Begehung um 190 €. Neben einem hohen Preis wirkt ein kleiner noch kleiner. Das nennt man Preisanker.',
-      beiDir: 'Wirkten die 190 € auf dich günstig? Dann kann der Anker mitgewirkt haben.',
+      titel: 'Der hohe Preis zuerst',
+      was: `Im Ergebnis stand zuerst das Paket ${PREISE.alleSinne}, darunter dein Set ${PREISE.set} und die Begehung um ${PREISE.begehung}. Neben einem hohen Preis wirkt ein kleinerer noch kleiner. Das nennt man Preisanker.`,
+      beiDir: 'Wirkten das Set oder die Begehung daneben günstig? Dann kann der Anker mitgewirkt haben.',
     },
   ];
 }
@@ -169,9 +172,11 @@ const AKKORDE = {
   fels: [261.63, 392],
 };
 
+let klangCtx; // einer für alle Klicks: Browser begrenzen, wie viele AudioContexts gleichzeitig laufen
 function spieleKlang(ton) {
-  const Ctx = window.AudioContext || window.webkitAudioContext;
-  const ctx = new Ctx();
+  klangCtx ??= new (window.AudioContext || window.webkitAudioContext)();
+  const ctx = klangCtx;
+  ctx.resume();
   AKKORDE[ton].forEach((frequenz, i) => {
     const osc = ctx.createOscillator();
     const lautstaerke = ctx.createGain();
@@ -185,10 +190,11 @@ function spieleKlang(ton) {
     osc.start(start);
     osc.stop(start + 2.5);
   });
-  setTimeout(() => ctx.close(), 3500);
 }
 
 if (typeof document !== 'undefined') {
+  // Erst hier, nicht inline im Kopf: Lädt app.js nicht, bleiben die Sinnesbilder sichtbar statt verdeckt.
+  document.documentElement.classList.add('js');
   const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Hero-Video startet nur ohne „Bewegung reduzieren“. Pause-Knopf wegen WCAG 2.2.2.
@@ -224,6 +230,7 @@ if (typeof document !== 'undefined') {
   const ergebnis = document.getElementById('ergebnis');
   // Adresse aus dem href lesen: Den nutzt auch der Kontakt-Link, so gibt es nur eine Stelle zum Ändern.
   const email = (document.getElementById('mail')?.getAttribute('href') || '').replace(/^mailto:/, '');
+  const ustHinweis = document.querySelector('[data-ust]')?.textContent.trim() || '';
   const klangMoeglich = Boolean(window.AudioContext || window.webkitAudioContext);
   const zaehler = form.querySelector('.zaehler');
   const balken = form.querySelector('.balken span');
@@ -270,7 +277,7 @@ if (typeof document !== 'undefined') {
     const link = mailtoLink(p, email);
     const sinne = [['Duft', p.duft], ['Klang', p.klang], ['Haptik', p.haptik], ['Licht & Farbe', p.licht], ['Geschmack', p.geschmack]];
     form.hidden = true;
-    // Reihenfolge ist Absicht: erst das große Paket als Preisanker, dann die Begehung, dann die Auflösung.
+    // Reihenfolge ist Absicht und steht so in der Auflösung: großes Paket als Preisanker, Set, Begehung.
     ergebnis.innerHTML = `
       <div class="etikett ergebnis-teil">
         <p class="etikett-kopf">Dein Grundton</p>
@@ -279,14 +286,15 @@ if (typeof document !== 'undefined') {
         <dl>${sinne.map(([dt, dd]) => `<div><dt>${dt}</dt><dd>${dd}</dd></div>`).join('')}</dl>
       </div>
       <div class="angebot ergebnis-teil">
-        <div class="angebot-zeile"><p>Das ganze Konzept für alle Sinne</p><p class="angebot-preis">ab 2.900 €</p></div>
-        <div class="angebot-zeile"><p>Zum Kennenlernen: die Sinnes-Begehung bei dir vor Ort</p><p class="angebot-preis">190 €</p></div>
+        <div class="angebot-zeile"><p>Das ganze Konzept für alle Sinne</p><p class="angebot-preis">${PREISE.alleSinne}</p></div>
+        <div class="angebot-zeile"><p>Dein <a href="#sets">Grundton-Set „${p.name}“</a>: Duft, Gerät, Klang und Leitfaden, fertig eingerichtet</p><p class="angebot-preis">${PREISE.set}</p></div>
+        <div class="angebot-zeile"><p>Zum Kennenlernen: die Sinnes-Begehung bei dir vor Ort</p><p class="angebot-preis">${PREISE.begehung}</p></div>
         <div class="aktionen">
           <a class="knopf" href="${link}">Begehung anfragen</a>
           ${klangMoeglich ? '<button class="knopf hell" type="button" data-klang>Klang hören</button>' : ''}
           <button class="knopf hell" type="button" data-neu>Neu starten</button>
         </div>
-        <p class="klein">Preise zzgl. allfälliger USt.</p>
+        <p class="klein" data-ust-kopie></p>
       </div>
       <div class="aufloesung ergebnis-teil">
         <h3>Moment. Ich habe gerade viermal versucht, dich zu beeinflussen.</h3>
@@ -299,6 +307,7 @@ if (typeof document !== 'undefined') {
           <div class="aktionen"><a class="knopf" href="${link}">Sinnes-Begehung anfragen</a></div>
         </div>
       </div>`;
+    ergebnis.querySelector('[data-ust-kopie]').textContent = ustHinweis;
     ergebnis.querySelector('.etikett-name').focus();
     ergebnis.querySelector('[data-klang]')?.addEventListener('click', () => spieleKlang(p.key));
     ergebnis.querySelector('[data-neu]').addEventListener('click', () => {
@@ -330,4 +339,4 @@ if (typeof document !== 'undefined') {
   });
 }
 
-if (typeof module !== 'undefined') module.exports = { GRUNDTOENE, FRAGEN, profil, mailtoLink, VORAUSWAHL, fortschritt, aufloesung };
+if (typeof module !== 'undefined') module.exports = { GRUNDTOENE, FRAGEN, profil, mailtoLink, VORAUSWAHL, fortschritt, aufloesung, PREISE };
