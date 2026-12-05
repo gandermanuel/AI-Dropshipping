@@ -45,10 +45,10 @@ const PLATZHALTER = {
 };
 
 function telefonLink(nummer) {
-  const n = String(nummer).replace(/[^\d+]/g, '');
-  if (n.startsWith('+')) return n;
-  if (n.startsWith('00')) return `+${n.slice(2)}`;
-  return `+43${n.replace(/^0/, '')}`;
+  let n = String(nummer).replace(/[^\d+]/g, '');
+  if (n.startsWith('00')) n = `+${n.slice(2)}`;
+  else if (!n.startsWith('+')) n = `+43${n.replace(/^0/, '')}`;
+  return n.replace(/^\+430/, '+43'); // „+43 (0)512 …“ ohne die Null
 }
 
 // dateiDa(relativerPfad) sagt, ob eine Datei im Website-Ordner liegt (im Test ersetzbar).

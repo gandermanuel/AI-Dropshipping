@@ -29,3 +29,26 @@ test('das alte Paket „Duft & Klang“ ist umbenannt', () => {
 test('der Gebietsschutz ist erklärt', () => {
   assert.match(html, /Gemeinde[^<]*Branche/);
 });
+
+// Werbetexte dürfen nicht mehr versprechen als Bedingungen und Produkte (UWG).
+const lies = datei => fs.readFileSync(path.join(__dirname, '..', datei), 'utf8');
+const werbung = ['index.html', 'betrieb/texte.md', 'betrieb/postkarte.html'].map(lies).join('\n');
+
+test('Gebietsschutz wird mit Frist versprochen, nie „für immer“', () => {
+  const gebiet = html.match(/<p class="gebiet">([^<]*)<\/p>/)[1];
+  assert.match(gebiet, /24 Monate/);
+  assert.doesNotMatch(werbung, /nie gleich|Nachbarschaft/);
+  assert.doesNotMatch(lies('betrieb/produkte.md') + lies('betrieb/handbuch.md'), /oder (die )?Feinabstimmung anbieten/);
+});
+
+test('keine Herkunftsangabe „aus Tirol“ für Mittel, die nicht aus Tirol sind', () => {
+  assert.doesNotMatch(werbung, /Mitteln aus Tirol|Grundtöne aus Tirol/);
+});
+
+test('Postkarte und Terminmail sagen, was die Begehung kostet', () => {
+  assert.match(lies('betrieb/postkarte.html'), /Begehung[^<]*190 €/);
+  const mail = lies('betrieb/texte.md').split('### 2.2')[1].split('### 2.3')[0];
+  assert.match(mail, /zwei Werktage/);
+  assert.match(mail, /95 €/);
+  assert.match(mail, /Bedingungen/);
+});

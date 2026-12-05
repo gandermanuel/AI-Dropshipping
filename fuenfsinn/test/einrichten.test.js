@@ -30,6 +30,8 @@ const alleDa = () => true;
 test('Telefonnummer wird zum internationalen tel:-Link', () => {
   assert.strictEqual(telefonLink('0512 123 456'), '+43512123456');
   assert.strictEqual(telefonLink('+43 660 1234567'), '+436601234567');
+  assert.strictEqual(telefonLink('+43 (0)512 123456'), '+43512123456');
+  assert.strictEqual(telefonLink('0043 (0) 660 1234567'), '+436601234567');
   assert.strictEqual(telefonLink('0043 660 1234567'), '+436601234567');
   assert.strictEqual(telefonLink('0660 / 123-45-67'), '+436601234567');
 });

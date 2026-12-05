@@ -21,3 +21,4 @@ package-lock.json
 # fünfsinn: persönliche Daten und erzeugte Website nicht einchecken
 fuenfsinn/daten.json
 fuenfsinn/fertig/
+fuenfsinn/medien/ich.*

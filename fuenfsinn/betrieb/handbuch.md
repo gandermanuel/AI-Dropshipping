@@ -15,6 +15,9 @@ Keine Rechts- oder Steuerberatung; Links führen zu offiziellen Stellen, dort gi
 | `postkarte.html` | Duft-Postkarte zum Drucken |
 | `../daten.beispiel.json`, `../einrichten.js` | Website mit deinen Daten füllen |
 
+**Vor dem Ausfüllen kopieren:** Vorlagen und Arbeitsmappe einmal in einen eigenen Ordner außerhalb des Projekts kopieren
+(z. B. iCloud > fünfsinn) und nur dort ausfüllen. Das Projekt liegt öffentlich auf GitHub, Kundendaten gehören nicht hinein.
+
 ## 1. Was nur du tun kannst
 
 In dieser Reihenfolge. Alles andere liegt fertig bereit.
@@ -51,7 +54,9 @@ In dieser Reihenfolge. Alles andere liegt fertig bereit.
    das dir dann die NeuFöG-Bestätigung ausstellt: <https://www.wko.at/gruendung/gebuehrenbefreiung>.
    Gewerbewortlaut: „Werbeagentur“. Standort: deine Adresse in Innsbruck.
 4. **Steuernummer:** kommt vom Finanzamt nach der Meldung. Ohne Steuernummer keine Rechnung.
-5. **Kleinunternehmer:** Bis 55.000 € Umsatz im Jahr verrechnest du keine Umsatzsteuer und brauchst keine UID-Nummer.
+5. **Kleinunternehmer:** Bis 55.000 € Umsatz im Jahr verrechnest du keine Umsatzsteuer und brauchst für deine Rechnungen keine UID-Nummer.
+   Kaufst du Leistungen von Firmen aus anderen EU-Ländern (z. B. Werbung auf Instagram oder Google), beim Finanzamt nach
+   einer UID-Nummer fragen: Dann musst oft du die Umsatzsteuer dafür abführen.
    Auf jede Rechnung kommt „Umsatzsteuerfrei aufgrund der Kleinunternehmerregelung“ (steht schon in den Vorlagen):
    <https://www.wko.at/steuern/kleinunternehmerregelung-umsatzsteuer>
 6. **SVS:** Mit dem Gewerbeschein bist du pflichtversichert. Bei kleinem Gewinn gibt es die Ausnahme von Kranken- und
@@ -74,7 +79,7 @@ In dieser Reihenfolge. Alles andere liegt fertig bereit.
 |---|---|---|---|---|
 | 1 | Kontakt | Postkarte abgeben, Netzwerk, Website. Jede Anfrage sofort in die Arbeitsmappe, Blatt „Pipeline“ | `postkarte.html` | gleicher Tag |
 | 2 | Antwort | Auf jede Mail oder Check-Mail antworten, Begehung vorschlagen | `texte.md` 2.1 | 2 Werktage |
-| 3 | Termin | Termin bestätigen, Gebietsschutz für die Branche prüfen | `texte.md` 2.2 | sofort |
+| 3 | Termin | Termin bestätigen, Bedingungen anhängen (Absage bis zwei Werktage vorher kostenlos), Gebietsschutz für die Branche prüfen | `texte.md` 2.2, `bedingungen.docx` | sofort |
 | 4 | Begehung | Bogen ausfüllen, alle acht Duftmuster riechen lassen, Fotos (mit Erlaubnis) | `begehung-bogen.docx` | 90 min |
 | 5 | Rechnung Begehung | Rechnung über 190 € | `rechnung.docx` | am selben Tag |
 | 6 | Bericht + Angebot | Bericht mit 5 Sofortmaßnahmen und Set-Empfehlung, Angebot mit Fixpreis, Bedingungen anhängen | `begehung-bericht.docx`, `angebot.docx`, `bedingungen.docx`, `texte.md` 2.3 | 3 Werktage |
@@ -140,7 +145,8 @@ Das Blatt „Kennzahlen“ zählt aus der Pipeline: angesprochen → Begehung �
    - `kleinunternehmer`: `true` oder `false`, ohne Anführungszeichen
    - `uid` und `mail_drittland` dürfen leer bleiben. `mail_drittland` nur füllen, wenn der Mail-Anbieter außerhalb
      der EU sitzt.
-   - Dein Foto in `medien/` legen (z. B. `ich.jpg`, Hochformat 4:5) und den Dateinamen bei `foto` eintragen.
+   - Dein Foto als `medien/ich.jpg` ablegen (oder `.png`, `.webp`; Hochformat 4:5) und den Dateinamen bei `foto`
+     eintragen. Dateien namens `ich.*` lässt Git aus, weil das Projekt öffentlich ist.
 3. `node einrichten.js` noch einmal. Wenn etwas fehlt oder nicht passt, sagt das Skript genau was, und es entsteht
    nichts Halbes.
 4. Den **Inhalt** von `fertig/` per FTP oder Datei-Manager des Hosters ins Hauptverzeichnis laden.
@@ -158,4 +164,4 @@ Website (Text, Preis) wieder `node einrichten.js` und `fertig/` neu hochladen.
 | Gerät defekt | Gewährleistung über den Partner, Ersatz vor Ort tauschen. |
 | Kunde zahlt nicht | Nach 7 Tagen Erinnerung, nach 21 Tagen Mahnung, danach WKO-Rechtsservice fragen. Vor Zahlung der Anzahlung nichts bestellen. |
 | Partner liefert nicht mehr | Zweiten Kandidaten aus dem Partner-Vergleich anfragen; Kunden offen informieren. |
-| Set ist im Gebiet schon vergeben | Zweitbestes Set oder Feinabstimmung anbieten, nie doppelt vergeben. |
+| Set ist im Gebiet schon vergeben | Zweitbestes Set anbieten, nie doppelt vergeben, auch nicht mit Feinabstimmung. |

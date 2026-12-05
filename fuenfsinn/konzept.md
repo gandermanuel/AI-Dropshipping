@@ -232,7 +232,7 @@ Erst online gehen, wenn alles abgehakt ist:
 - [ ] Duft-Partner mit **schriftlichen** Konditionen inkl. Kundenschutz, sonst kein Duft-Abo anbieten
 - [ ] Musiker für Sound-Logos gefunden, Nutzungsrechte geregelt
 - [ ] Foto in `medien/` gelegt, `daten.json` vollständig (inkl. `kleinunternehmer` passend zum Steuerstatus), `node einrichten.js` meldet „Fertig“
-- [ ] Feinabstimmung vom Duft-Partner schriftlich zugesagt, sonst die Zeile auf der Website und im Angebot streichen
+- [ ] Feinabstimmung vom Duft-Partner schriftlich zugesagt, sonst streichen: Website (Zeile beim Grundton-Set, „mit fein abgestimmtem Duft“ bei Alle Sinne) und Angebot
 - [ ] Inhalt von `fertig/` beim Hoster hochgeladen, Seite auf dem Handy geöffnet
 - [ ] Sinnes-Check auf dem eigenen Handy durchgespielt, E-Mail kommt an
 - [ ] Muster-AGB der Fachgruppe Werbung plus `betrieb/vorlagen/bedingungen.docx`, Impressum und Datenschutz vom WKO-Rechtsservice oder einem Anwalt gegenlesen lassen

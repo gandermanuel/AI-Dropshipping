@@ -105,8 +105,9 @@ auch ein paar Kunden da sind, dann höre und rieche ich den echten Betrieb.
 
 Bitte überleg dir vorher kurz: Was sollen Kunden über dich erzählen, wenn sie gehen?
 
-Die Begehung kostet 190 €, die Rechnung bekommst du danach per Mail. Wenn etwas dazwischenkommt, sag bis zwei Tage
-vorher Bescheid, dann verschieben wir kostenlos.
+Die Begehung kostet 190 €, die Rechnung bekommst du danach per Mail. Bis zwei Werktage vorher kannst du kostenlos
+verschieben oder absagen, bei späterer Absage verrechne ich 95 €. Die Einzelheiten stehen in meinen Bedingungen im
+Anhang.
 
 Bis bald
 [Vorname]
@@ -220,7 +221,7 @@ Nach jedem Gespräch in die Arbeitsmappe: Status „Gespräch“, bei Frage 8 un
   > Ich mache kleine Betriebe in Tirol mit allen fünf Sinnen erlebbar: mit einem Raumduft, der zu dir passt, mit Musik
   > in der richtigen Lautstärke, mit Papier und Licht, die sich nach dir anfühlen. Für Friseursalons, Cafés, Praxen,
   > Läden und Ferienwohnungen. Einstieg ist die Sinnes-Begehung vor Ort um 190 €, danach gibt es eines von vier
-  > fertigen Grundton-Sets: Zirbe, Bergfrisch, Stube oder Fels. Persönlich, aus Innsbruck, mit Mitteln aus Tirol.
+  > fertigen Grundton-Sets: Zirbe, Bergfrisch, Stube oder Fels. Persönlich, aus Innsbruck, inspiriert von Tirol.
   > Mach den kostenlosen Sinnes-Check auf meiner Website.
 
 - **Leistungen:** Sinnes-Begehung · Grundton-Set · Feinabstimmung Raumduft · Sound-Logo · Duft-Abo
@@ -234,7 +235,7 @@ Einmal pro Woche. Kurzes Video mit Ton, wo es geht. Immer mit der Frage am Ende,
    Sekunde in deinem Betrieb entscheidet die Nase. Was riechen deine Kunden?“
 2. **„So klingt ein Friseursalon. So könnte er klingen.“** Zehn Sekunden Föhn und Radio, dann zehn Sekunden mit
    leiser Akustik. Text: „Gleicher Raum, andere Stimmung. Welche Version willst du?“
-3. **„Vier Grundtöne aus Tirol“** Karussell mit den vier Etiketten Zirbe, Bergfrisch, Stube, Fels. Text: „Welcher bist
+3. **„Vier Grundtöne, inspiriert von Tirol“** Karussell mit den vier Etiketten Zirbe, Bergfrisch, Stube, Fels. Text: „Welcher bist
    du? Der Sinnes-Check auf meiner Website sagt es dir in zwei Minuten.“
 4. **„Ich habe dich gerade beeinflusst“** Video: Bildschirm vom Fortschrittsbalken bei 17 %. Text: „Warum startet er
    nicht bei 0? Die Auflösung gibt es am Ende des Sinnes-Checks.“
@@ -243,8 +244,9 @@ Einmal pro Woche. Kurzes Video mit Ton, wo es geht. Immer mit der Frage am Ende,
    passt zu dir?“
 7. **„Hinter den Kulissen: die Begehung“** Du mit Duftproben und Notizbuch bei einem (einverstandenen) Kunden. Text:
    „90 Minuten, fünf Sinne, fünf Maßnahmen.“
-8. **„Warum es dein Set in deiner Gemeinde nur einmal gibt“** Text auf Bild. „Zwei Friseure in einem Ort sollen nicht
-   gleich riechen. Deshalb gibt es jedes Set pro Gemeinde und Branche nur einmal.“
+8. **„Warum ich dein Set in deiner Gemeinde nur einmal vergebe“** Text auf Bild. „Zwei Friseure in einem Ort sollen
+   nicht gleich riechen. Deshalb vergebe ich jedes Set pro Gemeinde und Branche nur einmal: 24 Monate ab dem
+   Einrichten, mit Duft-Abo so lange, wie es läuft.“
 
 ## 6. 10-Minuten-Impuls für Netzwerk-Treffen: „Wie riecht dein Betrieb?“
 

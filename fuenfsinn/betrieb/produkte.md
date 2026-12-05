@@ -107,7 +107,8 @@ Einrichten einmal mit dem Kunden testen und die Stufe am Gerät markieren.
 
 Die Manufaktur passt den gewählten Duft auf den Raum an: Intensität, eine Akzentnote stärker oder schwächer. Ablauf:
 Briefing aus dem Begehungs-Bogen an den Partner, zwei Varianten als Muster, Kunde wählt. **Nur anbieten, wenn der
-Partner das schriftlich zusagt**, sonst die Zeile auf der Website und im Angebot streichen.
+Partner das schriftlich zusagt**, sonst streichen: auf der Website die Zeile beim Grundton-Set und bei „Alle Sinne“
+die Worte „mit fein abgestimmtem Duft“, im Angebot die Option.
 
 ## Alle Sinne (ab 2.900 €)
 
@@ -133,7 +134,8 @@ ist Kundenschutz beim Partner (siehe Handbuch): Bestellt der Kunde direkt, bekom
 Jedes Set gibt es pro **Gemeinde** und **Branche** nur einmal; in **Innsbruck** gilt statt der Gemeinde der
 **Stadtteil** (z. B. Wilten, Pradl, Hötting, Saggen). Der Schutz gilt 24 Monate ab dem Einrichten und verlängert sich,
 solange das Duft-Abo läuft. Vor jedem Angebot im Blatt „Gebietsschutz“ der Arbeitsmappe nachsehen; die Tabelle warnt
-bei Doppelbelegung. Ist das passende Set vergeben, das zweitbeste Set oder die Feinabstimmung anbieten.
+bei Doppelbelegung. Ist das passende Set vergeben, das zweitbeste Set anbieten. Eine Feinabstimmung macht daraus
+kein anderes Set.
 
 Branchen für die Tabelle: Friseur, Kosmetik, Massage und Physio, Yoga und Fitness, Café und Bäckerei, Hofladen und
 Lebensmittel, Laden und Handwerk, Ferienwohnung und Pension, Sonstiges.
