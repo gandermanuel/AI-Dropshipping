@@ -270,10 +270,7 @@ main > .hero { padding-top: 8rem; padding-bottom: clamp(5.5rem, 12vh, 8rem); }
 
 /* Über mich */
 .ueber { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 4rem; align-items: center; }
-.foto-platz {
-  aspect-ratio: 4 / 5; display: grid; place-items: center; text-align: center; padding: 2rem;
-  border: 1px dashed var(--stein); border-radius: 3px; color: var(--stein); font-size: .95rem;
-}
+.foto { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; background: var(--kalk-hell); color: var(--stein); }
 
 /* Kontakt */
 .kontakt .lead { color: var(--nebel); }

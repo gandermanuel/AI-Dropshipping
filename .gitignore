@@ -17,3 +17,7 @@ package-lock.json
 
 # Claude
 .claude/
+
+# fünfsinn: persönliche Daten und erzeugte Website nicht einchecken
+fuenfsinn/daten.json
+fuenfsinn/fertig/
