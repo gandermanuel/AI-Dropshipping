@@ -31,6 +31,8 @@ In dieser Reihenfolge. Alles andere liegt fertig bereit.
 - [ ] Betriebshaftpflicht abschließen (Frage aus Abschnitt 2 stellen)
 - [ ] Duft-Partner auswählen und Vereinbarung unterschreiben (Mails in `texte.md`, Vergleich in der Arbeitsmappe)
 - [ ] Musiker und Druckerei finden (Mails in `texte.md`)
+- [ ] Einen Musikdienst für Betriebe gratis testen: pro Set eine Beispiel-Playlist anlegen und prüfen, ob es genug
+      passende Stücke gibt (`produkte.md`, „Musik: woher sie kommt“)
 - [ ] Muster-AGB der Fachgruppe Werbung herunterladen, mit `vorlagen/bedingungen.docx` beim WKO-Rechtsservice prüfen lassen
 - [ ] Domain, Hosting und E-Mail bei einem Anbieter in der EU kaufen
 - [ ] Foto machen lassen, `daten.json` ausfüllen, Website einrichten und hochladen (Abschnitt 7)
@@ -80,15 +82,15 @@ In dieser Reihenfolge. Alles andere liegt fertig bereit.
 | 1 | Kontakt | Postkarte abgeben, Netzwerk, Website. Jede Anfrage sofort in die Arbeitsmappe, Blatt „Pipeline“ | `postkarte.html` | gleicher Tag |
 | 2 | Antwort | Auf jede Mail oder Check-Mail antworten, Begehung vorschlagen | `texte.md` 2.1 | 2 Werktage |
 | 3 | Termin | Termin bestätigen, Bedingungen anhängen (Absage bis zwei Werktage vorher kostenlos), Gebietsschutz für die Branche prüfen | `texte.md` 2.2, `bedingungen.docx` | sofort |
-| 4 | Begehung | Bogen ausfüllen, alle acht Duftmuster riechen lassen, Fotos (mit Erlaubnis) | `begehung-bogen.docx` | 90 min |
+| 4 | Begehung | Bogen ausfüllen, alle acht Duftmuster riechen lassen, Musikquelle und Lautsprecher ansehen, Fotos (mit Erlaubnis) | `begehung-bogen.docx` | 90 min |
 | 5 | Rechnung Begehung | Rechnung über 190 € | `rechnung.docx` | am selben Tag |
 | 6 | Bericht + Angebot | Bericht mit 5 Sofortmaßnahmen und Set-Empfehlung, Angebot mit Fixpreis, Bedingungen anhängen | `begehung-bericht.docx`, `angebot.docx`, `bedingungen.docx`, `texte.md` 2.3 | 3 Werktage |
 | 7 | Nachfassen | einmal nach 7 Tagen, einmal nach 14 Tagen, dann Ruhe | `texte.md` 2.4, 2.5 | 7 / 14 Tage |
 | 8 | Auftrag | unterschriebenes Angebot, Gebietsschutz eintragen | Arbeitsmappe | sofort |
 | 9 | Anzahlung | Anzahlungsrechnung 50 %. Erst nach Zahlungseingang bestellen | `anzahlungsrechnung.docx` | 14 Tage Ziel |
-| 10 | Bestellen | Duft und Gerät beim Partner, Lieferung zu dir oder zum Kunden | Partner-Mail | nach Zahlung |
-| 11 | Vorbereiten | Leitfaden ausfüllen, Playlist zusammenstellen | `leitfaden-*.docx` | vor dem Einrichten |
-| 12 | Einrichten | Gerät, Intensität, Musik, Leitfaden mit dem Team durchgehen, Lautstärke markieren | | 2 h vor Ort |
+| 10 | Bestellen | Duft und Gerät beim Partner, Lieferung zu dir oder zum Kunden. Den Kunden bitten, einen Musikdienst abzuschließen und bei der AKM anzumelden | Partner-Mail, `texte.md` 2.9 | nach Zahlung |
+| 11 | Vorbereiten | Leitfaden ausfüllen (Musikdienst, AKM-Nummer), Playlist nach dem Klangprofil vorbereiten | `leitfaden-*.docx` | vor dem Einrichten |
+| 12 | Einrichten | Gerät, Intensität, Playlist mit dem Kunden in seinem Musikdienst anlegen, Leitfaden mit dem Team durchgehen, Lautstärke markieren | | 2 h vor Ort |
 | 13 | Nachjustieren | nach 4 Wochen, Abo anbieten | `abo-vereinbarung.docx`, `texte.md` 2.6 | 4 Wochen |
 | 14 | Schlussrechnung | Rest abzüglich Anzahlung und Begehung | `schlussrechnung.docx` | nach Nachjustieren |
 | 15 | Referenz | Fotos, kurzes Zitat, Google-Bewertung erbitten | `texte.md` 2.7 | 2 Wochen später |
@@ -164,4 +166,5 @@ Website (Text, Preis) wieder `node einrichten.js` und `fertig/` neu hochladen.
 | Gerät defekt | Gewährleistung über den Partner, Ersatz vor Ort tauschen. |
 | Kunde zahlt nicht | Nach 7 Tagen Erinnerung, nach 21 Tagen Mahnung, danach WKO-Rechtsservice fragen. Vor Zahlung der Anzahlung nichts bestellen. |
 | Partner liefert nicht mehr | Zweiten Kandidaten aus dem Partner-Vergleich anfragen; Kunden offen informieren. |
+| Kunde will bei Spotify oder einem anderen Privat-Abo bleiben | Dort keine Playlist anlegen, auf Punkt 6 der Bedingungen hinweisen. Was er danach spielt, entscheidet er. |
 | Set ist im Gebiet schon vergeben | Zweitbestes Set anbieten, nie doppelt vergeben, auch nicht mit Feinabstimmung. |

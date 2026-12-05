@@ -117,6 +117,7 @@ fünfsinn stellt selbst nichts her, Duft, Geräte, Musik und Druck kommen von Pa
 
 **Weitere Partner:**
 - **Musik und Sound-Logo:** ein Musiker oder ein kleines Tonstudio in Innsbruck. Er muss die Rechte für diesen Zweck auch einräumen dürfen, was bei Mitgliedern einer Verwertungsgesellschaft nicht selbstverständlich ist. Im Vertrag die **exklusiven Nutzungsrechte** für den Kunden regeln. Ca. 400–600 € pro Sound-Logo ansetzen und vorher Angebote einholen.
+- **Hintergrundmusik:** kein Partner von fünfsinn. Der Kunde schließt den Musikdienst selbst ab (siehe Kapitel 7).
 - **Druck:** eine Druckerei in Tirol mit Naturpapier, Prägung und kleinen Auflagen.
 - **Licht:** nur Beratung. Kunden kaufen Leuchtmittel selbst, Installation macht ein Elektriker.
 
@@ -152,7 +153,7 @@ Vor dem Start beim **WKO-Gründerservice Tirol** (kostenlos) durchsprechen. Am b
 - **Diffusoren:** Als Händler musst du vor dem Weiterverkauf prüfen, ob CE-Kennzeichnung, Herstellerangaben und Anleitung vorhanden sind (Produktsicherheit, GPSR).
 - **Allergien:** Auch natürliche Öle enthalten Allergene (z. B. Limonen, Linalool). Dezent dosieren und dem Kunden einen Aushang empfehlen („Hier duftet es nach …, bei Fragen gern ansprechen“).
 - **Keine Heilsversprechen:** Nicht damit werben, dass Zirbe „den Schlaf verbessert“ oder „das Herz beruhigt“. Gesundheitsbezogene Werbung ohne gesicherte Belege ist irreführend (UWG).
-- **Musik:** Hintergrundmusik im Geschäft braucht eine Lizenz (AKM, ggf. auch für Leistungsschutzrechte). Private Streaming-Abos sind dafür nicht erlaubt. Alternative: Musik aus Bibliotheken mit ausdrücklicher gewerblicher Lizenz. Das Klangkonzept nennt dem Kunden die Kosten offen.
+- **Musik:** Hintergrundmusik im Geschäft braucht eine Lizenz (AKM, ggf. LSG), angemeldet vor dem ersten Abspielen. Private Streaming-Abos sind dafür nicht erlaubt. Der Kunde schließt selbst einen Musikdienst für Betriebe oder einen AKM-freien Dienst ab und ist Lizenznehmer, fünfsinn legt nur die Playlist an. Details in `betrieb/produkte.md`, „Musik: woher sie kommt“.
 - **Verträge:** Kurze AGB für Unternehmerkunden mit Leistungsbeschreibung, 50 % Anzahlung, Nutzungsrechten (Sound-Logo, Gestaltung) und Haftungsgrenzen. Vorlagen und kostenlose Rechtsberatung gibt es für WKO-Mitglieder.
 - **Versicherung:** Betriebshaftpflicht ist empfohlen. Schriftlich nachfragen, ob Schäden durch weitergegebene Produkte (Duft, Allergien, Geräte) gedeckt oder ausgeschlossen sind.
 - **Name:** „fünfsinn“ ist ein Arbeitstitel. Vor dem Launch Firmenbuch, Markenregister (Österreichisches Patentamt, EUIPO) und Domain prüfen. „Fünfsinn“ ist auch ein Familienname, u. a. einer Autorin zum Thema Markenbildung, und der Name eines Musikkollektivs.

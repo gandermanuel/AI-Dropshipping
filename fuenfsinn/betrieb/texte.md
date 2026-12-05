@@ -194,6 +194,27 @@ die Rechnung [Nummer] vom [Datum] über [Betrag] € ist seit [Datum] fällig. V
 Danke und liebe Grüße
 [Vorname]
 
+### 2.9 Vor dem Einrichten: Musik (mit der Anzahlungsrechnung)
+
+**Betreff:** Musik für [Betrieb]: zwei Dinge bis [Datum]
+
+Hallo [Vorname],
+
+damit am [Datum] auch die Musik läuft, brauchst du zwei Dinge. Private Abos wie Spotify oder Apple Music sind im
+Geschäft laut deren Bedingungen nicht erlaubt.
+
+1. Einen Musikdienst für Betriebe, z. B. [Dienst], ca. [Preis] € im Monat. Günstiger ist ein AKM-freier Dienst wie
+   [Dienst], dafür mit weniger bekannten Stücken.
+2. Die Anmeldung bei der AKM, bevor das erste Stück läuft: online auf akm.at unter „Musiknutzende“. Ob zusätzlich die
+   LSG dazukommt, sagt dir die AKM. Mit einem AKM-freien Dienst entfällt das laut Anbieter, solange nur dessen Musik
+   läuft.
+
+Am [Datum] legen wir die Playlist für „[Set]“ gemeinsam in deinem Konto an und stellen die Lautstärke ein. Deine
+Zugangsdaten brauche ich dafür nicht.
+
+Liebe Grüße
+[Vorname]
+
 ## 3. Leitfaden für die 10 Gespräche ohne Verkauf
 
 Ziel: herausfinden, ob es den Bedarf gibt. Nichts verkaufen, nichts erklären, zuhören. 15–20 Minuten.

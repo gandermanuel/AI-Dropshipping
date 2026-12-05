@@ -52,3 +52,9 @@ test('Postkarte und Terminmail sagen, was die Begehung kostet', () => {
   assert.match(mail, /95 €/);
   assert.match(mail, /Bedingungen/);
 });
+
+test('Set-Text sagt, dass Musikdienst und Lizenz nicht im Preis stecken', () => {
+  const set = html.match(/vier fertigen Sets<\/a>:([^<]*)</)[1];
+  assert.match(set, /Musikdienst/);
+  assert.match(set, /zahlst du selbst/);
+});

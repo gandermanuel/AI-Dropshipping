@@ -26,7 +26,7 @@ Dafür erlauben sie Vorher-nachher-Fotos und die Nennung als Referenz (Abschnitt
 |---|---|---|
 | Duft | Einer von zwei vorab gewählten Düften des Sets aus der Bibliothek der Duftmanufaktur. Der Kunde riecht beide bei der Begehung und wählt. Fertig gekennzeichnete Ware, nichts umfüllen. | in der Begehung |
 | Gerät | Ein Diffusor (Kaltvernebelung) für einen Raum, mit erster Füllung, CE-Kennzeichnung und deutscher Anleitung | 0,5 h Bestellung |
-| Klang | Klangprofil des Sets, eine Playlist-Vorgabe aus einer Quelle mit gewerblicher Lizenz und eine Lautstärke-Regel. Lizenzgebühren (z. B. AKM) zahlt der Kunde selbst, die Kosten nenne ich offen. | 2 h |
+| Klang | Klangprofil des Sets, eine Playlist im Musikdienst des Kunden und eine Lautstärke-Regel (siehe „Musik: woher sie kommt“). Musikdienst und Lizenzgebühren (AKM, ggf. LSG) zahlt der Kunde selbst, die Kosten nenne ich offen. | 2 h |
 | Leitfaden | Sinnes-Leitfaden für den Betrieb (Word-Vorlage je Set), damit Team und Aushilfen es jeden Tag gleich machen | 1 h |
 | Haptik, Licht, Geschmack | konkrete Empfehlungen im Leitfaden, keine Umsetzung | im Leitfaden |
 | Einrichten | vor Ort: Gerät aufstellen, Intensität einstellen, Musik einrichten, Leitfaden durchgehen | 2,5 h inkl. Fahrt |
@@ -36,7 +36,7 @@ Dafür erlauben sie Vorher-nachher-Fotos und die Nennung als Referenz (Abschnitt
 | **Summe** | | **10 h** |
 
 **Nicht enthalten:** Elektroinstallation, Leuchtmittel, Lebensmittel und Getränke (der Kunde schenkt selbst aus),
-Musik-Lizenzgebühren, Umbau, Druck (außer bei „Alle Sinne“). Licht, Geschmack und Raum bleiben reine Beratung.
+Musikdienst und Musik-Lizenzgebühren, Lautsprecher, Umbau, Druck (außer bei „Alle Sinne“). Licht, Geschmack und Raum bleiben reine Beratung.
 
 ## Die vier Sets
 
@@ -102,6 +102,22 @@ nichts Rauchiges. Sehr dezent. Zwei Vorschläge, einer kühler, einer ledriger.
 
 Zwei Menschen müssen sich in normaler Lautstärke unterhalten können, ohne die Musik bewusst zu hören. Beim
 Einrichten einmal mit dem Kunden testen und die Stufe am Gerät markieren.
+
+### Musik: woher sie kommt
+
+fünfsinn liefert keine Musik. Die Playlist läuft im Musikdienst des Kunden, er ist Lizenznehmer.
+
+- **Nicht erlaubt:** Spotify, Apple Music, YouTube Music, Amazon Music und ähnliche Privat-Abos. Laut ihren
+  Nutzungsbedingungen sind sie nur für den privaten Gebrauch.
+- **Weg 1, bekannte Musik:** ein Musikdienst für Betriebe, z. B. Soundtrack (soundtrack.io, laut Website ab 37 USD im
+  Monat). Dazu meldet der Kunde die Musik bei der AKM an, **bevor** das erste Stück läuft, sonst darf die AKM den
+  doppelten Tarif verlangen (akm.at/musiknutzende, FAQ). Ob zusätzlich die LSG verrechnet, bei der Anmeldung fragen.
+- **Weg 2, AKM-freie Musik:** Dienste wie melodial.com oder audiorooms.at werben damit, dass keine AKM-Gebühren anfallen
+  (eigene Angabe, nicht geprüft). Günstiger, aber weniger bekannte Stücke. Läuft daneben auch nur ein geschütztes
+  Stück, braucht der Kunde die AKM-Lizenz doch.
+- **Meine Arbeit:** Ich lege die Playlist nach dem Klangprofil des Sets gemeinsam mit dem Kunden in seinem Konto an
+  (keine Zugangsdaten an mich), stelle die Lautstärke ein und trage Dienst und AKM-Nummer in den Leitfaden ein.
+- **Lautsprecher** sind nicht im Preis. Meist ist einer da, sonst kauft ihn der Kunde selbst.
 
 ## Feinabstimmung (+ 350 €)
 
