@@ -1,7 +1,11 @@
 # fünfsinn – Geschäftskonzept
 
 Marketing für alle Sinne für kleine Betriebe in Tirol. Standort Innsbruck, Start nebenbei (unter 10 h/Woche, unter 1.000 € Budget).
-Stand: 3. Dezember 2026. Zahlen sind Annahmen, sofern nicht anders vermerkt. Keine Rechts- oder Steuerberatung.
+Stand: 5. Dezember 2026. Zahlen sind Annahmen, sofern nicht anders vermerkt. Keine Rechts- oder Steuerberatung.
+
+**Für den Betrieb:** `betrieb/handbuch.md` (Gründung, Ablauf vom Kontakt bis zum Abo, Woche, Geld), `betrieb/produkte.md`
+(die vier Grundton-Sets im Detail), `betrieb/texte.md` (Mails, Gesprächsleitfaden, Posts), `betrieb/vorlagen/` (Angebot,
+Rechnungen, Bedingungen, Begehung, Leitfäden), `betrieb/fuenfsinn-betrieb.xlsx` (Arbeitsmappe) und `betrieb/postkarte.html`.
 
 ---
 
@@ -48,25 +52,35 @@ Zwei Namen, nicht verwechseln:
 - **Sinnes-Check:** das kostenlose Online-Quiz auf der Website
 - **Sinnes-Begehung:** der bezahlte Termin vor Ort
 
-| Paket | Inhalt | Preis | Zeit (Annahme) | Fremdkosten (Annahme) |
+| Stufe | Inhalt | Preis | Zeit (Annahme) | Fremdkosten (Annahme) |
 |---|---|---|---|---|
-| Sinnes-Begehung | 90 Minuten vor Ort, Kurzbericht mit 5 Sofortmaßnahmen | 190 € | 3 h inkl. Fahrt und Bericht | Fahrt ca. 15 € |
-| Duft & Klang | Duft aus der Partner-Bibliothek, ausgewählt und auf den Raum abgestimmt; Diffusor; Klangkonzept (Musik, Lautstärke, Lizenzlösung); Nachbesuch nach 4 Wochen | ab 1.490 €, Begehung angerechnet | 18 h + 3 h Begehung | ca. 350 € (Duft und Gerät) + Fahrt |
-| Alle Sinne | alles aus Duft & Klang plus Sound-Logo, Haptik (Karten, Gutscheine, Verpackung), Beratung zu Licht und Farbe, Geschmacksmoment, Begleitung | ab 2.900 €, Begehung angerechnet | 35 h + 3 h Begehung | ca. 1.150 € (Duft/Gerät 350, Musiker 400, Druck 300, Material 100) + Fahrt |
-| Sound-Logo einzeln | auf Anfrage | nach Angebot des Musikers plus Aufschlag | 3 h | Musiker ca. 400–600 € |
-| Duft-Abo | Nachfüllung über den Partner | ab 39 €/Monat | 0,5 h/Monat | ca. 20 € |
+| Sinnes-Begehung | 90 Minuten vor Ort, alle acht Duftproben riechen, Kurzbericht mit 5 Sofortmaßnahmen und Set-Empfehlung | 190 € | 3 h inkl. Fahrt und Bericht | Fahrt ca. 15 € |
+| Grundton-Set | eines von vier fertigen Sets (Zirbe, Bergfrisch, Stube, Fels): Duft aus der Partner-Bibliothek, Diffusor, Klangprofil mit Lautstärke-Regel, Sinnes-Leitfaden fürs Team, Einrichten, Nachjustieren nach 4 Wochen | ab 1.490 €, Begehung angerechnet | 10 h + 3 h Begehung | ca. 350 € (Duft und Gerät) + 2 Fahrten |
+| Feinabstimmung | Duft mit der Manufaktur auf den Raum abgestimmt, nur mit schriftlicher Zusage des Partners | + 350 € | 2 h | ca. 100 € |
+| Alle Sinne | Set und Feinabstimmung plus Sound-Logo, Haptik (Karten oder Gutscheine), Licht-Termin, Geschmacksmoment, Begleitung | ab 2.900 €, Begehung angerechnet | 25 h + 3 h Begehung | ca. 1.250 € (Duft/Gerät 350, Feinabstimmung 100, Musiker 400, Druck 300, Material 100) + 4 Fahrten |
+| Duft-Abo | Nachfüllung direkt von der Manufaktur, monatlich kündbar | ab 39 €/Monat | 0,5 h/Monat | ca. 20 € |
 
-**Deckungsbeitrag pro Stunde (vor Steuern und SVS):**
+Die Sets sind fertig durchdacht, damit nicht jeder Auftrag bei null beginnt: gleiche Sätze im Sinnes-Check, auf der
+Website und im Leitfaden, Duft-Briefing für den Partner in `betrieb/produkte.md`.
+
+**Gebietsschutz:** Jedes Set gibt es pro Gemeinde und Branche nur einmal, in Innsbruck pro Stadtteil. Der Schutz gilt
+24 Monate ab dem Einrichten und verlängert sich, solange das Abo läuft. Das ist ein echter Grund, früh zu buchen, und
+bindet ans Abo. Die Arbeitsmappe warnt bei Doppelbelegung.
+
+**Deckungsbeitrag pro Stunde (vor Steuern und SVS, Arbeitsmappe Blatt „Kalkulation“):**
 
 | Paket | Rechnung | pro Stunde |
 |---|---|---|
 | Sinnes-Begehung | (190 − 15) / 3 h | ca. 58 € |
-| Duft & Klang (inkl. Begehung) | (1.490 − 350 − 15) / 21 h | ca. 54 € |
-| Alle Sinne (inkl. Begehung) | (2.900 − 1.150 − 15) / 38 h | ca. 46 € |
+| Grundton-Set (inkl. Begehung) | (1.490 − 350 − 45) / 13 h | ca. 84 € |
+| Set mit Feinabstimmung (inkl. Begehung) | (1.840 − 450 − 45) / 15 h | ca. 90 € |
+| Alle Sinne (inkl. Begehung) | (2.900 − 1.250 − 75) / 28 h | ca. 56 € |
 | Duft-Abo | (39 − 20) / 0,5 h | ca. 38 € |
 
-**Puffer:** Wenn die echten Stunden um 30 % höher liegen, sinkt Duft & Klang auf ca. 43 €/h. Deshalb ab dem ersten Auftrag jede Stunde mitschreiben.
-Liegt der Satz nach zwei Aufträgen unter 40 €/h, den Diffusor separat verrechnen oder den Preis anheben.
+**Puffer:** Wenn die echten Stunden um 30 % höher liegen, sinkt das Set auf ca. 65 €/h und Alle Sinne auf ca. 43 €/h.
+Deshalb ab dem ersten Auftrag jede Stunde ins Blatt „Stunden“. Liegt der Satz nach zwei Aufträgen unter 40 €/h, den
+Diffusor separat verrechnen oder den Preis anheben. Das Abo liegt schon ohne Puffer unter 40 €/h; es zählt wegen der
+Bindung und des Gebietsschutzes, nicht wegen des Stundensatzes.
 
 **Regeln, die Geld schützen:**
 - Nach der Begehung gibt es ein schriftliches Angebot mit Fixpreis. Das „ab“ auf der Website ist kein offenes Ende.
@@ -80,7 +94,7 @@ Im Gegenzug gibt es Vorher-nachher-Fotos und die schriftliche Erlaubnis, den Bet
 
 fünfsinn stellt selbst nichts her, Duft, Geräte, Musik und Druck kommen von Partnern. Das spart Lager, Kapital und Haftung.
 
-**Ohne schriftliche Zusage eines Duft-Partners gibt es keinen Launch.** Die Pakete Duft & Klang und Alle Sinne und das Abo hängen daran.
+**Ohne schriftliche Zusage eines Duft-Partners gibt es keinen Launch.** Die Grundton-Sets, Alle Sinne und das Abo hängen daran, die Feinabstimmung zusätzlich an einer eigenen Zusage.
 
 **Kriterien für den Duft-Partner (schriftlich bestätigen lassen)**
 - liefert fertig nach CLP gekennzeichnete Düfte, Nachfüllungen **und Duftmuster** (Sicherheitsdatenblatt vorhanden)
@@ -111,9 +125,9 @@ fünfsinn stellt selbst nichts her, Duft, Geräte, Musik und Druck kommen von Pa
 Etwa 2 Stunden pro Woche, dazu ca. 1 Stunde Verwaltung. Kaltakquise bringt erfahrungsgemäß nur wenige Prozent Abschlüsse, deshalb rechnet der Plan **vorsichtig: von 30 angesprochenen Betrieben werden 2 bis 3 Begehungen**.
 
 1. **Duft-Postkarte, persönlich vorbeigebracht.** Das ist das sinnliche Lockmittel und der Kern der Akquise.
-   - Naturpapier-Karte mit einem **fertig gekennzeichneten Duftmuster des Partners** (kein selbst beträufelter Streifen, siehe CLP), kurzer handschriftlicher Gruß, QR-Code zum Sinnes-Check.
-   - Text: „So könnte dein Betrieb riechen. Wie er noch klingen und sich anfühlen könnte, zeigt dir der Sinnes-Check auf fuenfsinn: 2 Minuten, kostenlos.“
-   - Jede Karte trägt einen kurzen Code (z. B. „K7“). Im Gespräch danach fragen. Das ersetzt Tracking, das die Website bewusst nicht hat.
+   - Naturpapier-Karte mit einem **fertig gekennzeichneten Duftmuster des Partners** (kein selbst beträufelter Streifen, siehe CLP) und kurzem handschriftlichem Gruß. Druckvorlage: `betrieb/postkarte.html` (A6, Domain als Text, Impressum nach Mediengesetz).
+   - Vorne: „Wie riecht dein Geschäft?“ Hinten: „So könnte dein Betrieb riechen. Wie er noch klingen und sich anfühlen könnte, zeigt dir der Sinnes-Check“, dazu die Domain.
+   - Jede Karte trägt einen kurzen Code von Hand (z. B. „K7“), der in die Pipeline der Arbeitsmappe kommt. Im Gespräch danach fragen. Das ersetzt Tracking, das die Website bewusst nicht hat.
    - In Innsbruck persönlich abgeben (ca. 5 Betriebe pro Woche). Das kostet kein Porto, und du kommst gleich ins Gespräch.
    - Kosten für 50 Karten: Druck ca. 40–60 €, Duftmuster vom Partner (Preis anfragen).
 2. **Sinnes-Check auf der Website.** Er führt direkt zur E-Mail mit vorausgefülltem Profil. Der eigentliche Hook kommt danach: „Moment. Ich habe gerade viermal versucht, dich zu beeinflussen.“ Die Seite zeigt, welche vier (echten) Werbetricks im Check steckten und welche bei dir sichtbar waren. Wer das erlebt hat, glaubt dir, dass Wirkung planbar ist. Im Gespräch und beim 10-Minuten-Impuls (Punkt 4) lässt sich genau darauf aufbauen.
@@ -130,8 +144,8 @@ Vor dem Start beim **WKO-Gründerservice Tirol** (kostenlos) durchsprechen. Am b
 - **Gewerbe:** „Werbeagentur“ ist laut WKO ein freies Gewerbe, ein Befähigungsnachweis ist nicht nötig. Anmeldung online über das Unternehmensserviceportal oder beim Stadtmagistrat Innsbruck. Mit dem Neugründungs-Förderungsgesetz (NeuFöG) fallen viele Gebühren weg.
 - **Erst anmelden, dann verkaufen:** Vorab-Gespräche und Interviews sind okay. Bezahlte Begehungen und Angebote erst mit Gewerbeschein.
 - **Gewerbeumfang:** Klären, ob der Weiterverkauf von Duft und Geräten ein zusätzliches freies Handelsgewerbe braucht. Licht, Geschmack und Raum bleiben **reine Beratung**: nichts installieren, nichts ausschenken, nicht umbauen.
-- **Steuer:** Die Kleinunternehmerregelung ist wahrscheinlich (Umsatzgrenze derzeit 55.000 € im Jahr, Details beim Finanzamt prüfen). Danach den Preis-Hinweis auf der Website fix formulieren, entweder „zzgl. 20 % USt“ oder „Kleinunternehmer, keine USt“. „Zzgl. allfälliger USt“ gilt nur bis dahin.
-- **Sozialversicherung (SVS):** Mit dem Gewerbeschein besteht Pflichtversicherung. Bei kleinem Einkommen im Nebenerwerb gibt es eine Ausnahme-Möglichkeit für Kranken- und Pensionsversicherung (Kleinunternehmer-Ausnahme). Das Ziel-Ergebnis aus Kapitel 8 kann **nahe an dieser Grenze** liegen, deshalb die aktuellen Grenzen bei der SVS erfragen und **30 % des Gewinns zurücklegen**, falls nachgezahlt werden muss. Die Unfallversicherung bleibt.
+- **Steuer:** Die Kleinunternehmerregelung ist wahrscheinlich (Umsatzgrenze derzeit 55.000 € im Jahr, Details beim Finanzamt prüfen). Den Preis-Hinweis auf der Website setzt `kleinunternehmer` in `daten.json` (Kapitel 10): „keine Umsatzsteuer, Endpreise“ oder „zzgl. 20 % USt“.
+- **Sozialversicherung (SVS):** Mit dem Gewerbeschein besteht Pflichtversicherung. Bei kleinem Einkommen im Nebenerwerb gibt es eine Ausnahme-Möglichkeit für Kranken- und Pensionsversicherung (Kleinunternehmer-Ausnahme). Grenzen 2026 laut SVS: Einkünfte höchstens 6.613,20 €, Umsatz höchstens 55.000 €, nur auf Antrag. Das Ziel-Ergebnis aus Kapitel 8 liegt **knapp darunter**, deshalb **30 % des Gewinns zurücklegen**, falls nachgezahlt werden muss. Die Arbeitsmappe zeigt den Stand im Blatt „Kennzahlen“. Die Unfallversicherung bleibt.
 - **Arbeitsvertrag:** Wenn du angestellt bist, deinen Dienstvertrag auf Nebenbeschäftigungs- oder Konkurrenzklauseln prüfen und den Nebenerwerb gegebenenfalls melden.
 - **Verbraucher oder Unternehmer?** Ist ein Kunde Verbraucher (z. B. manche Privatzimmervermieter) und wird der Vertrag bei ihm vor Ort geschlossen, gilt ein 14-tägiges Rücktrittsrecht nach FAGG mit Belehrungspflicht. Im Zweifel Angebote schriftlich schicken und die Belehrung beilegen (Vorlage bei der WKO).
 - **Raumduft und CLP:** Raumdüfte mit ätherischen Ölen sind meist kennzeichnungspflichtige Gemische (z. B. hautsensibilisierend, gewässergefährdend). Deshalb nur fertig gekennzeichnete Ware und Muster des Partners weitergeben. **Nicht selbst umfüllen, beträufeln oder umetikettieren**, sonst wirst du selbst zum verantwortlichen Lieferanten.
@@ -162,23 +176,23 @@ Vor dem Start beim **WKO-Gründerservice Tirol** (kostenlos) durchsprechen. Am b
 
 Laptop, Handy und Auto sind vorhanden (Annahme). Die Fremdkosten der Pakete sind nicht dabei, weil sie erst nach der Anzahlung bestellt werden.
 
-**Ziel für Jahr 1 (nebenbei, vorsichtig):**
+**Ziel für Jahr 1 (nebenbei, vorsichtig, Arbeitsmappe Blatt „Kalkulation“):**
 
 | | Anzahl | Umsatz | Deckungsbeitrag | Stunden |
 |---|---|---|---|---|
 | Begehungen ohne Folgeauftrag | 7 | 1.330 € | ca. 1.225 € | 21 |
-| Duft & Klang (inkl. Begehung) | 2 | 2.980 € | ca. 2.250 € | 42 |
-| Alle Sinne (inkl. Begehung) | 1 | 2.900 € | ca. 1.735 € | 38 |
-| Duft-Abo (3 Kunden, je 6 bezahlte Monate) | 18 Monate | 702 € | ca. 342 € | 10 |
-| Gründungsangebot (3 × 3 Monate Abo geschenkt) | | | ca. −180 € | |
+| Grundton-Set (inkl. Begehung) | 2 | 2.980 € | ca. 2.190 € | 26 |
+| Alle Sinne (inkl. Begehung) | 1 | 2.900 € | ca. 1.575 € | 28 |
+| Duft-Abo (3 Kunden, je 6 bezahlte Monate) | 18 Monate | 702 € | ca. 342 € | 9 |
+| Gründungsangebot (3 × 3 Monate Abo geschenkt) | 9 Monate | | ca. −180 € | 4,5 |
 | Akquise und Verwaltung (ca. 3 h/Woche) | | | | ca. 150 |
-| **Summe** | | **ca. 7.900 €** | **ca. 5.370 €** | **ca. 260 h (≈ 5 h/Woche)** |
+| **Summe** | | **ca. 7.900 €** | **ca. 5.150 €** | **ca. 240 h (≈ 4,6 h/Woche)** |
 
-Nach Abzug der Startkosten bleiben **grob 4.500–4.900 €** vor Einkommensteuer, SVS und WKO-Grundumlage. Das ist der Deckungsbeitrag, nicht der steuerliche Gewinn. Den rechnet am Jahresende die Einnahmen-Ausgaben-Rechnung.
+Nach Abzug der Startkosten bleiben **grob 4.250–4.650 €** vor Einkommensteuer, SVS und WKO-Grundumlage. Das ist der Deckungsbeitrag, nicht der steuerliche Gewinn. Den rechnet am Jahresende die Einnahmen-Ausgaben-Rechnung.
 
-**Break-even:** Die Startkosten sind mit einem Paket „Duft & Klang“ wieder herinnen, oder mit etwa fünf Begehungen allein.
+**Break-even:** Die Startkosten sind mit einem Grundton-Set wieder herinnen (ca. 1.095 € Deckungsbeitrag), oder mit etwa fünf Begehungen allein.
 
-**Die größte Unsicherheit:** Ob Einzelunternehmer 1.490 € für Duft und Klang zahlen, ist ungeprüft. Genau dafür ist die Begehung um 190 € da: Sie testet die Zahlungsbereitschaft günstig. Wenn nach 5 Begehungen niemand ein Paket bucht, ein kleineres Paket einführen, etwa „Nur Duft“ um ca. 690 €.
+**Die größte Unsicherheit:** Ob Einzelunternehmer 1.490 € für ein Grundton-Set zahlen, ist ungeprüft. Genau dafür ist die Begehung um 190 € da: Sie testet die Zahlungsbereitschaft günstig. Wenn nach 5 Begehungen niemand ein Set bucht, ein kleineres Paket einführen, etwa „Nur Duft“ um ca. 690 €.
 
 ## 9. 90-Tage-Plan (unter 10 h pro Woche, Start im Winter)
 
@@ -186,7 +200,7 @@ Nach Abzug der Startkosten bleiben **grob 4.500–4.900 €** vor Einkommensteue
 |---|---|---|
 | 1–2 | **10 Gespräche ohne Verkauf** mit Friseuren, Kosmetik, Läden aus deinem Umfeld: „Was tust du, damit sich Kunden an dich erinnern? Würdest du 190 € für eine Begehung zahlen?“ Parallel Name prüfen, Termin beim WKO-Gründerservice. | ehrliches Bild der Nachfrage |
 | 3–4 | Wenn mindestens 3 von 10 „ja, vielleicht“ sagen: Gewerbe anmelden, SVS und Finanzamt, Geschäftskonto. 3 Duft-Kandidaten anfragen, Konditionen schriftlich. | Gewerbeschein, Partner-Angebote |
-| 5–6 | Partner wählen, Muster bestellen; Musiker und Druckerei finden; Platzhalter auf der Website füllen, Website online stellen; Google-Unternehmensprofil anlegen | Partner fix, Website live |
+| 5–6 | Partner wählen, Muster bestellen; Musiker und Druckerei finden; `daten.json` ausfüllen, `node einrichten.js`, Website online stellen; Google-Unternehmensprofil anlegen | Partner fix, Website live |
 | 7–10 | 50 Duft-Postkarten; ca. 30 Betriebe ansprechen (Winter: Friseure, Kosmetik, Läden; Tourismus erst ab April) | 2–3 Begehungen |
 | 11–13 | Begehungen durchführen, Angebote schreiben; erstes Paket umsetzen; Stunden und Fremdkosten genau mitschreiben | erste echte Zahlen |
 
@@ -198,12 +212,14 @@ Ziel: 2–3 Begehungen, 1 Paket, 1 Referenz.
 
 Liegt in diesem Ordner: `index.html`, `impressum.html`, `datenschutz.html`, `style.css`, `app.js`, dazu `medien/` (Video, Standbilder, Quellen) und `schrift/`.
 
-- Eine Seite: Video-Hero mit den fünf Sinnen → Idee → fünf Sinne → **Sinnes-Check** (eine Frage pro Schritt, Ergebnis als „Duft-Etikett“, Preisanker, dann die Auflösung der vier Tricks) → Pakete → Ablauf → Über mich → Kontakt.
+- Eine Seite: Video-Hero mit den fünf Sinnen → Idee → fünf Sinne → **Sinnes-Check** (eine Frage pro Schritt, Ergebnis als „Duft-Etikett“, Preisanker, dann die Auflösung der vier Tricks) → Pakete → die vier Grundton-Sets → Ablauf → Über mich → Kontakt. Das Ergebnis des Checks nennt das passende Set mit Preis.
 - **Die vier Tricks sind bewusst alle wahr:** Priming durch das Video, Fortschrittsbalken startet bei 17 %, eine vorausgewählte Antwort, zuerst der hohe Paketpreis. Keine falschen Countdowns, Bewertungen oder Knappheit, denn wer vor der Auflösung abspringt, darf nicht getäuscht worden sein (UWG).
 - Video aus fünf Pexels-Clips (Lizenz siehe `medien/QUELLEN.md`). Später gegen eigene Aufnahmen aus echten Kundenprojekten tauschen, das wirkt noch stärker. Bei „Bewegung reduzieren“ zeigt die Seite ein Standbild.
 - Keine Cookies, kein Tracking, keine externen Schriften oder Videos. Deshalb ist auch kein Cookie-Banner nötig.
-- **Online stellen:** Den ganzen Ordner (ohne `konzept.md` und `test/`) bei einem Webhoster in der EU hochladen. Ein österreichischer oder deutscher Hoster mit Domain und E-Mail kostet ca. 3–6 €/Monat. Ein Hoster außerhalb der EU wäre ein Drittlandtransfer und müsste in der Datenschutzerklärung stehen.
-- **Test der Quiz-Logik:** `node --test test/*.test.js`
+- **Einrichten:** Im Ordner `fuenfsinn` einmal `node einrichten.js` starten. Beim ersten Mal legt es `daten.json` an; dort Name, Adresse, E-Mail, Telefon, Domain, Hoster, Logfile-Frist, E-Mail-Anbieter, Über-mich-Text, Foto und `kleinunternehmer` eintragen, dann noch einmal starten. Es füllt alle Platzhalter, setzt Suchmaschinen-Angaben (strukturierte Daten, Vorschaubild, `sitemap.xml`) und schreibt nach `fertig/` genau die Dateien, die auf den Server gehören. Fehlt etwas, sagt es, was.
+- **Online stellen:** Den Inhalt von `fertig/` bei einem Webhoster in der EU hochladen. Ein österreichischer oder deutscher Hoster mit Domain und E-Mail kostet ca. 3–6 €/Monat. Ein Hoster außerhalb der EU wäre ein Drittlandtransfer und müsste in der Datenschutzerklärung stehen (Feld `mail_drittland`).
+- `daten.json` und `fertig/` sind vom Git ausgeschlossen, weil das Repository öffentlich ist.
+- **Tests (Quiz-Logik, Seite, Einrichten):** `node --test test/*.test.js`
 
 ## 11. Launch-Checkliste
 
@@ -215,10 +231,8 @@ Erst online gehen, wenn alles abgehakt ist:
 - [ ] Dienstvertrag auf Nebenbeschäftigungsklauseln geprüft (falls angestellt)
 - [ ] Duft-Partner mit **schriftlichen** Konditionen inkl. Kundenschutz, sonst kein Duft-Abo anbieten
 - [ ] Musiker für Sound-Logos gefunden, Nutzungsrechte geregelt
-- [ ] E-Mail-Adresse statt `hallo@example.at` eintragen: `index.html` (Kontakt-Link: `href` **und** sichtbarer Text), `impressum.html`, `datenschutz.html`
-- [ ] Telefonnummer eintragen: `index.html` (Text und `tel:`-Link), `impressum.html`
-- [ ] Alle `[Platzhalter: …]` in Impressum und Datenschutz füllen (Name, Adresse, Hoster, Logfile-Frist, E-Mail-Anbieter, UID)
-- [ ] Foto und Über-mich-Text auf der Startseite
-- [ ] Preis-Hinweis passend zum Steuerstatus (Kapitel 7)
+- [ ] Foto in `medien/` gelegt, `daten.json` vollständig (inkl. `kleinunternehmer` passend zum Steuerstatus), `node einrichten.js` meldet „Fertig“
+- [ ] Feinabstimmung vom Duft-Partner schriftlich zugesagt, sonst die Zeile auf der Website und im Angebot streichen
+- [ ] Inhalt von `fertig/` beim Hoster hochgeladen, Seite auf dem Handy geöffnet
 - [ ] Sinnes-Check auf dem eigenen Handy durchgespielt, E-Mail kommt an
-- [ ] AGB, Impressum und Datenschutz vom WKO-Rechtsservice oder einem Anwalt gegenlesen lassen
+- [ ] Muster-AGB der Fachgruppe Werbung plus `betrieb/vorlagen/bedingungen.docx`, Impressum und Datenschutz vom WKO-Rechtsservice oder einem Anwalt gegenlesen lassen
