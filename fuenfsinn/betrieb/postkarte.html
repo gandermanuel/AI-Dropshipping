@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fünfsinn – Duft-Postkarte zum Drucken</title>
+<style>
+  /* A6 (148 × 105 mm) plus 2 mm Beschnitt rundum. Text bleibt 8 mm vom Rand. */
+  @font-face {
+    font-family: "Bodoni Moda";
+    src: url("../schrift/bodoni-moda-latin.woff2") format("woff2");
+    font-weight: 400 700;
+  }
+  @page { size: 152mm 109mm; margin: 0; }
+  :root {
+    --nacht: #0c1813; --latsche: #1d3a2f; --kalk: #e8eae4; --stein: #56605a;
+    --zirbe: #e4c59c; --alpenrose: #a8325a;
+    --display: "Bodoni Moda", "Bodoni 72", Didot, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: var(--sans); color: var(--latsche); }
+
+  .karte {
+    width: 152mm; height: 109mm; padding: 8mm; position: relative; overflow: hidden;
+    break-after: page; display: grid;
+  }
+  .karte:last-of-type { break-after: auto; }
+
+  /* Vorderseite */
+  .vorne { background: var(--nacht); color: var(--kalk); grid-template-rows: auto 1fr auto; }
+  .marke { font-family: var(--display); font-size: 5.2mm; color: var(--zirbe); margin: 0; }
+  .vorne h1 {
+    font-family: var(--display); font-weight: 400; font-size: 15.5mm; line-height: .95;
+    letter-spacing: -.03em; margin: 0; align-self: end;
+  }
+  .vorne h1 span { display: block; }
+  .vorne h1 span + span { color: var(--zirbe); font-style: italic; }
+  .fuss { display: flex; justify-content: space-between; align-items: baseline; margin-top: 5mm;
+          font-size: 2.9mm; letter-spacing: .02em; color: rgba(232, 234, 228, .72); }
+  .fuss p { margin: 0; }
+
+  /* Rückseite: Papierweiß, damit Stift und Code gut lesbar sind */
+  .hinten { background: #fff; grid-template-columns: 1fr 46mm; grid-template-rows: 1fr auto; column-gap: 7mm; }
+  .text { align-self: start; }
+  .text p { margin: 0 0 3mm; }
+  .einladung { font-family: var(--display); font-size: 5.6mm; line-height: 1.15; }
+  .domain { font-family: var(--display); font-size: 7mm; color: var(--alpenrose); line-height: 1.1; overflow-wrap: anywhere; }
+  .klein { font-size: 2.9mm; line-height: 1.45; color: var(--stein); }
+  .gruss { border-left: .25mm solid var(--zirbe); padding-left: 5mm; display: grid; grid-template-rows: 1fr auto; }
+  .linien { background: repeating-linear-gradient(to bottom, transparent 0 8.6mm, rgba(29, 58, 47, .28) 8.6mm 8.85mm); }
+  .code { margin: 3mm 0 0; font-size: 2.9mm; color: var(--stein); display: flex; gap: 2mm; align-items: end; }
+  .code span { flex: 1; border-bottom: .25mm solid rgba(29, 58, 47, .45); height: 6mm; }
+  .absender { grid-column: 1 / -1; margin: 4mm 0 0; font-size: 2.6mm; line-height: 1.4; color: var(--stein); }
+  .absender strong { color: var(--latsche); font-weight: 600; }
+
+  /* Bildschirm: Anleitung, Felder zum Ausfüllen, Karten mit Schatten */
+  @media screen {
+    body { background: #c9ccc0; padding: 2rem 1rem 4rem; }
+    .anleitung { max-width: 152mm; margin: 0 auto 2rem; font-size: 1rem; line-height: 1.55; }
+    .anleitung h2 { font-family: var(--display); font-weight: 400; font-size: 2rem; margin: 0 0 .5rem; }
+    .anleitung ol { padding-left: 1.3rem; }
+    .anleitung button {
+      font: inherit; font-weight: 600; padding: .7rem 1.3rem; border: 0; border-radius: 3px;
+      background: var(--latsche); color: var(--kalk); cursor: pointer;
+    }
+    .anleitung button:focus-visible, .feld:focus-visible { outline: 3px solid var(--alpenrose); outline-offset: 2px; }
+    .meldung { color: var(--alpenrose); font-weight: 600; min-height: 1.55em; }
+    .karte { margin: 0 auto 2rem; box-shadow: 0 1px 2px rgba(0,0,0,.2), 0 12px 30px rgba(0,0,0,.18); }
+    .feld { outline: 1px dashed var(--alpenrose); outline-offset: 1px; background: rgba(168, 50, 90, .06); min-width: 3em; display: inline-block; }
+    .beschnitt { position: absolute; inset: 2mm; border: 1px dashed rgba(168, 50, 90, .5); pointer-events: none; }
+  }
+  @media print {
+    .anleitung, .beschnitt { display: none; }
+  }
+</style>
+</head>
+<body>
+<section class="anleitung" aria-labelledby="anleitung-titel">
+  <h2 id="anleitung-titel">Duft-Postkarte</h2>
+  <ol>
+    <li>Die rot umrandeten Felder auf der Rückseite anklicken und ausfüllen. Der Name erscheint zweimal und wird mitgezogen.</li>
+    <li>„Als PDF sichern“ drücken, im Druckdialog „Als PDF sichern“ wählen, Ränder „Keine“, Hintergrundgrafiken an. Das Format (152 × 109 mm, A6 mit 2 mm Beschnitt) kommt aus der Seite. Am verlässlichsten in Chrome.</li>
+    <li>PDF an die Druckerei (Mail in <code>texte.md</code>, 1.3): 50 Stück, beidseitig, 350 g/m² Naturpapier ungestrichen. Die gestrichelte Linie zeigt den Beschnitt und wird nicht gedruckt.</li>
+    <li>Auf jede Karte von Hand einen kurzen Gruß und einen Code (z. B. K7) schreiben, den Code in der Arbeitsmappe, Blatt „Pipeline“, notieren. Das Duftmuster vom Partner beilegen: fertig gekennzeichnet, nichts selbst beträufeln.</li>
+  </ol>
+  <p><button type="button" id="drucken">Als PDF sichern</button></p>
+  <p class="meldung" id="meldung" role="status" aria-live="polite"></p>
+</section>
+
+<article class="karte vorne" aria-label="Vorderseite">
+  <p class="marke">fünfsinn</p>
+  <h1><span>Wie riecht</span> <span>dein Geschäft?</span></h1>
+  <div class="fuss"><p>Marketing für alle Sinne</p><p>Innsbruck</p></div>
+  <div class="beschnitt" aria-hidden="true"></div>
+</article>
+
+<article class="karte hinten" aria-label="Rückseite">
+  <div class="text">
+    <p class="einladung">So könnte dein Betrieb riechen. Wie er noch klingen und sich anfühlen könnte, zeigt dir der Sinnes-Check:</p>
+    <p class="domain"><span class="feld" contenteditable="true" role="textbox" aria-label="Domain, z. B. fuenfsinn.at" data-feld="Domain">[Domain]</span></p>
+    <p class="klein">Fünf Fragen, zwei Minuten, kostenlos. Oder ich komme vorbei, und wir gehen deinen Betrieb Sinn für Sinn durch: Sinnes-Begehung, 90 Minuten, 190 €.</p>
+  </div>
+  <div class="gruss">
+    <div class="linien" aria-label="Platz für einen handgeschriebenen Gruß"></div>
+    <p class="code">Code <span aria-label="Platz für den Kartencode"></span></p>
+  </div>
+  <p class="absender">
+    <strong><span class="feld" contenteditable="true" role="textbox" aria-label="Vor- und Nachname" data-feld="Name">[Name]</span></strong>,
+    <span class="feld" contenteditable="true" role="textbox" aria-label="Telefonnummer" data-feld="Telefon">[Telefon]</span><br>
+    Medieninhaber: <span class="feld" contenteditable="true" role="textbox" aria-label="Vor- und Nachname" data-feld="Name">[Name]</span>, Innsbruck.
+    Hersteller: <span class="feld" contenteditable="true" role="textbox" aria-label="Druckerei und Ort" data-feld="Druckerei">[Druckerei, Ort]</span>.
+  </p>
+  <div class="beschnitt" aria-hidden="true"></div>
+</article>
+
+<script>
+  const felder = [...document.querySelectorAll('.feld')];
+  // Gleiche Felder (Name steht zweimal) gleich halten.
+  felder.forEach(f => f.addEventListener('input', () => {
+    felder.filter(g => g !== f && g.dataset.feld === f.dataset.feld).forEach(g => { g.textContent = f.textContent; });
+  }));
+  document.getElementById('drucken').addEventListener('click', () => {
+    const offen = [...new Set(felder.filter(f => /^\s*\[|^\s*$/.test(f.textContent)).map(f => f.dataset.feld))];
+    const meldung = document.getElementById('meldung');
+    if (offen.length) {
+      meldung.textContent = `Bitte zuerst ausfüllen: ${offen.join(', ')}.`;
+      felder.find(f => f.dataset.feld === offen[0]).focus();
+      return;
+    }
+    meldung.textContent = '';
+    window.print();
+  });
+</script>
+</body>
+</html>
